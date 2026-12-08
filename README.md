@@ -196,3 +196,109 @@ Ensure that your code handles exceptions gracefully and that your logic is robus
 
 **Good luck! We're excited to see your approach to this challenge.**
 
+
+---
+
+# Solution: a surgical AI Editor
+
+## How to run
+
+```bash
+pip install -r requirements.txt      # litellm, python-dotenv, requests
+cp env.example .env                  # fill in LLM_API_KEY / LLM_API_BASE / LLM_MODEL_NAME
+python3 rectifier.py rectify-all     # writes all 104 files to rectified_articles/ (~1-2 min, ~$0.25)
+python3 evaluate.py                  # offline metrics (no LLM calls)
+```
+
+No third-party services are used besides the LLM endpoint configured in `.env`.
+
+> `requirements.txt` originally pinned `litellm==1.49.5`, which is not installable from PyPI, so it is now pinned
+> to `litellm==1.81.16` (tested on Python 3.12 and 3.14).
+
+## Approach
+
+The core design rule: **the LLM never rewrites the article.** It only proposes small edits, and plain Python
+decides whether to apply them. Text outside an accepted edit cannot change, so preservation holds by
+construction.
+
+```
+AI article ──► 1. strip "Error Annotations" block ──► 2. LLM: propose edits (JSON) ──► 3. validate ──► 4. apply ──► output
+                                                         ▲   (article + source)          (no LLM)       (string splice)
+                                                         └── 5. second pass only for heavily-edited articles
+```
+
+1. **Preprocess** (`editor/preprocess.py`): 101 of the 104 AI articles end with an `Error Annotations` JSON block
+   (`**Error Annotations:**` or `## Error Annotations:`). It is cut off and **never shown to the model**.
+   The pipeline detects errors from the source alone. The annotations are used only by `evaluate.py`.
+2. **Propose** (`editor/prompts.py`, `editor/pipeline.py`): one `gpt-oss-120b` call with the source and the
+   article. It returns `{"edits": [{"find", "replace", "evidence", "reason"}]}`. The prompt has three parts:
+   - The error types seen in the data: numbers, magnitudes, dates, names, places, flipped meaning, wrong
+     attribution, and invented details.
+   - The strict non-errors: style, synonyms, omissions, and claims about topics the source does not cover.
+     Some sources are partial, e.g. 014's source is a match preview with no player statistics.
+   - Edit rules: copy `find` verbatim, keep it short, and prefer replacing words over deleting them.
+3. **Validate** (`editor/apply_edits.py`, no LLM). An edit is rejected if:
+   - It is a no-op.
+   - Its span is larger than 45 words, or it adds more than 15 words.
+   - It spans several lines.
+   - It deletes a whole line, heading or sentence, or more than 20 words.
+   - Its new words are absent from the source and its evidence quote does not match the source.
+   - It would push the article past a change budget of 30% of its words.
+4. **Apply**: locate `find` exactly once (up to three times for a repeated wrong value), falling back to
+   matching that tolerates whitespace, quote and dash variants. Splice in the replacement, keep the article's
+   own quote and dash characters, and tidy punctuation left behind by deletions.
+5. **Second pass**: articles with 8 or more applied edits get one more detection call on the patched text.
+   The call lists the spans already fixed, which it must not touch.
+
+**Robustness:**
+- Retries follow the provider's "try again in Xs" hint and fall back to plain-text JSON when JSON mode fails.
+- An on-disk response cache (`.cache/llm`) makes reruns free.
+- Each article is wrapped so it always gets an output: if anything fails, the annotation-stripped original is saved.
+- `rectify-all` processes 6 articles in parallel.
+
+## Evaluation (`evaluate.py`)
+
+There is no full answer key, so several complementary signals are combined, all computed from word-level diffs:
+
+| | Signal | Source of truth |
+|---|---|---|
+| A | Edit recall / precision / exact-fix, similarity vs. the do-nothing baseline | 10 human references (backed up in `reference_articles/`) |
+| B | Recall of annotated errors, correctness of short fixes, count of edits outside annotated spans | the annotation blocks (offline only) |
+| B2 | `--judge`: an LLM judge tries to refute each edit outside annotated spans. The 20-item hand-review sample is labelled in a local UI (`python review_judge.py`), then `--calibrate` reports judge/human agreement | source text |
+| C | % of words changed per article (humans: ~1–4%) | AI article |
+| D | Hard checks: file present, no fences/JSON/annotation leftovers, line and heading structure kept | output files |
+| E | Tokens per article, projected run cost | `logs/` |
+
+## Results and design decisions
+
+| Version | Change | Ref. similarity (baseline 0.948) | Annotated-error recall | Unannotated edits | Median % changed |
+|---|---|---|---|---|---|
+| v1 (dev 1–40) | "unsupported claim ⇒ error" | 0.919 | 0.98 | 110 | 6.6% |
+| v2 | edit only contradicted text; no line deletions; change budget | 0.957 | 0.78 | 46 | 2.9% |
+| v3 | budget counts only changed words | 0.957 | 0.86 | 47 | 2.9% |
+| v3 + high reasoning | | 0.959 | 0.63 | 56 | 2.6% |
+| v3 + 2 samples (union) | | 0.955 | 0.87 | 55 | 3.1% |
+| **final (all 104)** | + no whole-sentence deletions | **0.957** | **0.85** (held-out 41–104: 0.85) | 128 | **2.6%** |
+
+What drove the decisions:
+- **Unsupported is not the same as wrong.** Telling the model that anything the source doesn't support is an
+  error found almost every annotated error, but it deleted correct content wholesale (article 014 lost every line).
+  The final rule is to fix only what the source contradicts.
+- **Medium reasoning effort** beat high: high effort was 3× the tokens, about 8× slower, and had lower recall.
+- **One detection sample** was kept: a second sample bought about 1 point of recall at the cost of more false
+  positives and double the spend.
+- **LLM judge on edits outside the annotations:** 111 of 130 were rated supported. A 20-edit hand review
+  (in `review_judge.py`) labelled 18–19 of 20 as real fixes. Examples are "ToyStar" → "Pop Mart" and "₹38,200" →
+  "₹3,820 crore", errors that the annotation blocks don't list. The judge agreed with the hand labels on 18–19 of 20
+  (90–95%). It made one clear mistake: it called "winner" → "nominee" unsupported while quoting the source that
+  supports it. So the judge is a reliable aggregate signal but is not trusted on single edits. The only hand-rejected
+  edit (a multi-sentence deletion in 088) is now blocked by the whole-sentence guard.
+- **Rejected idea: a source-coverage guard on deletions.** We considered refusing a clause deletion when the rest
+  of its sentence isn't covered by the source. Measured on all applied deletions, this would have blocked the most
+  valuable ones: invented clauses naturally score low on coverage (e.g. 0.33 for 004's "municipal administration",
+  0.43 for 025's "battery life improves by 20%").
+- **Cost:** about 4.6k tokens per article; a full run costs about $0.25. Total development spend was about $0.70 of $3.
+
+Known limitations: about 15% of annotated errors are still missed, mostly subtle attribution and paraphrase
+errors in the heavily corrupted articles (004, 015, 024, 025). Some of the human references contain judgement
+calls (e.g. 009 shortens "Mallika Arora" to "Arora") that a source-grounded editor won't reproduce.

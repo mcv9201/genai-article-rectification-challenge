@@ -1,0 +1,1014 @@
+{
+  "summary": {
+    "A_all": {
+      "n": 10,
+      "edit_recall": 0.5384615384615384,
+      "edit_precision": 0.86,
+      "fix_exact": 0.7857142857142857,
+      "sim": 0.958727640886579,
+      "sim_baseline": 0.9479542834134421
+    },
+    "A_clean": {
+      "n": 7,
+      "edit_recall": 0.7575757575757576,
+      "edit_precision": 0.896551724137931,
+      "fix_exact": 0.88,
+      "sim": 0.9861608542593614,
+      "sim_baseline": 0.9746963470541269
+    },
+    "B": {
+      "articles": 37,
+      "annotated": 164,
+      "located": 151,
+      "recall": 0.6291390728476821,
+      "fix_correct": 0.4714285714285714,
+      "fix_eligible": 140,
+      "our_edits": 174,
+      "unannotated_edits": 56
+    },
+    "C": {
+      "median_pct_changed": 2.5718706446507453,
+      "p90_pct_changed": 9.642857142857142,
+      "over_15pct": [
+        "article_015"
+      ]
+    },
+    "D": [],
+    "E": {
+      "articles": 40,
+      "prompt_tokens": 100369,
+      "completion_tokens": 236515,
+      "tokens_per_article": 8422.1,
+      "two_pass": 2,
+      "errors": [
+        [
+          "article_024",
+          "LLMError: LLM call failed: litellm.BadRequestError: OpenAIException - litellm.BadRequestError: GroqException - {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}}\n. Received Mod"
+        ],
+        [
+          "article_025",
+          "LLMError: LLM call failed: litellm.BadRequestError: OpenAIException - litellm.BadRequestError: GroqException - {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}}\n. Received Mod"
+        ]
+      ]
+    }
+  },
+  "ref_rows": [
+    {
+      "id": "article_001",
+      "gold": 10,
+      "ours": 7,
+      "recall_hits": 6,
+      "precision_hits": 6,
+      "fix_exact": 3,
+      "sim": 0.9433962264150944,
+      "sim_baseline": 0.9405405405405406
+    },
+    {
+      "id": "article_002",
+      "gold": 4,
+      "ours": 5,
+      "recall_hits": 4,
+      "precision_hits": 5,
+      "fix_exact": 4,
+      "sim": 0.9948892674616695,
+      "sim_baseline": 0.9795221843003413
+    },
+    {
+      "id": "article_003",
+      "gold": 6,
+      "ours": 7,
+      "recall_hits": 6,
+      "precision_hits": 6,
+      "fix_exact": 5,
+      "sim": 0.9853372434017595,
+      "sim_baseline": 0.9750367107195301
+    },
+    {
+      "id": "article_004",
+      "gold": 32,
+      "ours": 8,
+      "recall_hits": 8,
+      "precision_hits": 8,
+      "fix_exact": 6,
+      "sim": 0.7548387096774194,
+      "sim_baseline": 0.7232
+    },
+    {
+      "id": "article_005",
+      "gold": 7,
+      "ours": 5,
+      "recall_hits": 5,
+      "precision_hits": 5,
+      "fix_exact": 4,
+      "sim": 0.9671052631578947,
+      "sim_baseline": 0.9471947194719472
+    },
+    {
+      "id": "article_006",
+      "gold": 4,
+      "ours": 3,
+      "recall_hits": 2,
+      "precision_hits": 2,
+      "fix_exact": 2,
+      "sim": 0.9924242424242424,
+      "sim_baseline": 0.98989898989899
+    },
+    {
+      "id": "article_007",
+      "gold": 7,
+      "ours": 4,
+      "recall_hits": 3,
+      "precision_hits": 3,
+      "fix_exact": 2,
+      "sim": 0.9633699633699634,
+      "sim_baseline": 0.9635036496350365
+    },
+    {
+      "id": "article_008",
+      "gold": 2,
+      "ours": 2,
+      "recall_hits": 2,
+      "precision_hits": 2,
+      "fix_exact": 2,
+      "sim": 1.0,
+      "sim_baseline": 0.9922279792746114
+    },
+    {
+      "id": "article_009",
+      "gold": 3,
+      "ours": 6,
+      "recall_hits": 3,
+      "precision_hits": 3,
+      "fix_exact": 2,
+      "sim": 0.9859154929577465,
+      "sim_baseline": 0.9929278642149929
+    },
+    {
+      "id": "article_010",
+      "gold": 3,
+      "ours": 3,
+      "recall_hits": 3,
+      "precision_hits": 3,
+      "fix_exact": 3,
+      "sim": 1.0,
+      "sim_baseline": 0.9754901960784313
+    }
+  ],
+  "ann_rows": [
+    {
+      "id": "article_004",
+      "annotated": 16,
+      "located": 16,
+      "touched": 7,
+      "fix_eligible": 12,
+      "fix_correct": 2,
+      "unannotated_edits": 0,
+      "our_edits": 8
+    },
+    {
+      "id": "article_005",
+      "annotated": 4,
+      "located": 3,
+      "touched": 2,
+      "fix_eligible": 3,
+      "fix_correct": 2,
+      "unannotated_edits": 2,
+      "our_edits": 5
+    },
+    {
+      "id": "article_006",
+      "annotated": 2,
+      "located": 0,
+      "touched": 0,
+      "fix_eligible": 0,
+      "fix_correct": 0,
+      "unannotated_edits": 3,
+      "our_edits": 3
+    },
+    {
+      "id": "article_007",
+      "annotated": 5,
+      "located": 5,
+      "touched": 3,
+      "fix_eligible": 5,
+      "fix_correct": 2,
+      "unannotated_edits": 1,
+      "our_edits": 4
+    },
+    {
+      "id": "article_008",
+      "annotated": 2,
+      "located": 2,
+      "touched": 2,
+      "fix_eligible": 2,
+      "fix_correct": 2,
+      "unannotated_edits": 0,
+      "our_edits": 2
+    },
+    {
+      "id": "article_009",
+      "annotated": 3,
+      "located": 3,
+      "touched": 3,
+      "fix_eligible": 3,
+      "fix_correct": 3,
+      "unannotated_edits": 3,
+      "our_edits": 6
+    },
+    {
+      "id": "article_010",
+      "annotated": 3,
+      "located": 3,
+      "touched": 3,
+      "fix_eligible": 3,
+      "fix_correct": 3,
+      "unannotated_edits": 0,
+      "our_edits": 3
+    },
+    {
+      "id": "article_011",
+      "annotated": 4,
+      "located": 4,
+      "touched": 2,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 1
+    },
+    {
+      "id": "article_012",
+      "annotated": 5,
+      "located": 5,
+      "touched": 4,
+      "fix_eligible": 5,
+      "fix_correct": 2,
+      "unannotated_edits": 2,
+      "our_edits": 10
+    },
+    {
+      "id": "article_013",
+      "annotated": 1,
+      "located": 0,
+      "touched": 0,
+      "fix_eligible": 0,
+      "fix_correct": 0,
+      "unannotated_edits": 3,
+      "our_edits": 3
+    },
+    {
+      "id": "article_014",
+      "annotated": 1,
+      "located": 0,
+      "touched": 0,
+      "fix_eligible": 0,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_015",
+      "annotated": 13,
+      "located": 11,
+      "touched": 9,
+      "fix_eligible": 10,
+      "fix_correct": 3,
+      "unannotated_edits": 3,
+      "our_edits": 20
+    },
+    {
+      "id": "article_016",
+      "annotated": 3,
+      "located": 3,
+      "touched": 3,
+      "fix_eligible": 3,
+      "fix_correct": 3,
+      "unannotated_edits": 0,
+      "our_edits": 4
+    },
+    {
+      "id": "article_017",
+      "annotated": 4,
+      "located": 4,
+      "touched": 4,
+      "fix_eligible": 4,
+      "fix_correct": 3,
+      "unannotated_edits": 3,
+      "our_edits": 12
+    },
+    {
+      "id": "article_018",
+      "annotated": 2,
+      "located": 2,
+      "touched": 2,
+      "fix_eligible": 2,
+      "fix_correct": 1,
+      "unannotated_edits": 2,
+      "our_edits": 4
+    },
+    {
+      "id": "article_019",
+      "annotated": 4,
+      "located": 4,
+      "touched": 3,
+      "fix_eligible": 4,
+      "fix_correct": 3,
+      "unannotated_edits": 0,
+      "our_edits": 3
+    },
+    {
+      "id": "article_020",
+      "annotated": 5,
+      "located": 5,
+      "touched": 5,
+      "fix_eligible": 5,
+      "fix_correct": 4,
+      "unannotated_edits": 0,
+      "our_edits": 5
+    },
+    {
+      "id": "article_021",
+      "annotated": 4,
+      "located": 3,
+      "touched": 3,
+      "fix_eligible": 3,
+      "fix_correct": 2,
+      "unannotated_edits": 2,
+      "our_edits": 6
+    },
+    {
+      "id": "article_022",
+      "annotated": 2,
+      "located": 0,
+      "touched": 0,
+      "fix_eligible": 0,
+      "fix_correct": 0,
+      "unannotated_edits": 10,
+      "our_edits": 10
+    },
+    {
+      "id": "article_023",
+      "annotated": 5,
+      "located": 4,
+      "touched": 3,
+      "fix_eligible": 4,
+      "fix_correct": 3,
+      "unannotated_edits": 9,
+      "our_edits": 13
+    },
+    {
+      "id": "article_024",
+      "annotated": 16,
+      "located": 15,
+      "touched": 0,
+      "fix_eligible": 14,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_025",
+      "annotated": 19,
+      "located": 19,
+      "touched": 0,
+      "fix_eligible": 18,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_026",
+      "annotated": 4,
+      "located": 4,
+      "touched": 4,
+      "fix_eligible": 4,
+      "fix_correct": 4,
+      "unannotated_edits": 0,
+      "our_edits": 4
+    },
+    {
+      "id": "article_027",
+      "annotated": 4,
+      "located": 4,
+      "touched": 4,
+      "fix_eligible": 3,
+      "fix_correct": 3,
+      "unannotated_edits": 0,
+      "our_edits": 4
+    },
+    {
+      "id": "article_028",
+      "annotated": 4,
+      "located": 4,
+      "touched": 3,
+      "fix_eligible": 3,
+      "fix_correct": 1,
+      "unannotated_edits": 0,
+      "our_edits": 4
+    },
+    {
+      "id": "article_029",
+      "annotated": 2,
+      "located": 2,
+      "touched": 2,
+      "fix_eligible": 2,
+      "fix_correct": 2,
+      "unannotated_edits": 2,
+      "our_edits": 4
+    },
+    {
+      "id": "article_030",
+      "annotated": 1,
+      "located": 1,
+      "touched": 1,
+      "fix_eligible": 1,
+      "fix_correct": 1,
+      "unannotated_edits": 0,
+      "our_edits": 1
+    },
+    {
+      "id": "article_031",
+      "annotated": 5,
+      "located": 5,
+      "touched": 5,
+      "fix_eligible": 4,
+      "fix_correct": 4,
+      "unannotated_edits": 0,
+      "our_edits": 6
+    },
+    {
+      "id": "article_032",
+      "annotated": 1,
+      "located": 1,
+      "touched": 1,
+      "fix_eligible": 1,
+      "fix_correct": 0,
+      "unannotated_edits": 3,
+      "our_edits": 4
+    },
+    {
+      "id": "article_033",
+      "annotated": 3,
+      "located": 2,
+      "touched": 2,
+      "fix_eligible": 2,
+      "fix_correct": 1,
+      "unannotated_edits": 0,
+      "our_edits": 3
+    },
+    {
+      "id": "article_034",
+      "annotated": 1,
+      "located": 1,
+      "touched": 1,
+      "fix_eligible": 1,
+      "fix_correct": 1,
+      "unannotated_edits": 1,
+      "our_edits": 2
+    },
+    {
+      "id": "article_035",
+      "annotated": 1,
+      "located": 1,
+      "touched": 1,
+      "fix_eligible": 1,
+      "fix_correct": 1,
+      "unannotated_edits": 0,
+      "our_edits": 1
+    },
+    {
+      "id": "article_036",
+      "annotated": 2,
+      "located": 2,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 4,
+      "our_edits": 4
+    },
+    {
+      "id": "article_037",
+      "annotated": 4,
+      "located": 4,
+      "touched": 4,
+      "fix_eligible": 4,
+      "fix_correct": 3,
+      "unannotated_edits": 0,
+      "our_edits": 4
+    },
+    {
+      "id": "article_038",
+      "annotated": 3,
+      "located": 3,
+      "touched": 3,
+      "fix_eligible": 3,
+      "fix_correct": 3,
+      "unannotated_edits": 3,
+      "our_edits": 6
+    },
+    {
+      "id": "article_039",
+      "annotated": 3,
+      "located": 3,
+      "touched": 3,
+      "fix_eligible": 2,
+      "fix_correct": 1,
+      "unannotated_edits": 0,
+      "our_edits": 2
+    },
+    {
+      "id": "article_040",
+      "annotated": 3,
+      "located": 3,
+      "touched": 3,
+      "fix_eligible": 3,
+      "fix_correct": 3,
+      "unannotated_edits": 0,
+      "our_edits": 3
+    }
+  ],
+  "preservation": [
+    [
+      "article_001",
+      5.361930294906166,
+      7
+    ],
+    [
+      "article_002",
+      2.04778156996587,
+      5
+    ],
+    [
+      "article_003",
+      4.129793510324483,
+      7
+    ],
+    [
+      "article_004",
+      5.590062111801243,
+      8
+    ],
+    [
+      "article_005",
+      2.588996763754045,
+      5
+    ],
+    [
+      "article_006",
+      0.7575757575757576,
+      3
+    ],
+    [
+      "article_007",
+      2.5547445255474455,
+      4
+    ],
+    [
+      "article_008",
+      0.7772020725388601,
+      2
+    ],
+    [
+      "article_009",
+      2.542372881355932,
+      6
+    ],
+    [
+      "article_010",
+      2.450980392156863,
+      3
+    ],
+    [
+      "article_011",
+      0.6960556844547564,
+      1
+    ],
+    [
+      "article_012",
+      9.764309764309765,
+      10
+    ],
+    [
+      "article_013",
+      0.7653061224489796,
+      3
+    ],
+    [
+      "article_014",
+      0.0,
+      0
+    ],
+    [
+      "article_015",
+      18.51851851851852,
+      20
+    ],
+    [
+      "article_016",
+      2.6666666666666665,
+      4
+    ],
+    [
+      "article_017",
+      7.357859531772576,
+      12
+    ],
+    [
+      "article_018",
+      5.699481865284974,
+      4
+    ],
+    [
+      "article_019",
+      1.3245033112582782,
+      3
+    ],
+    [
+      "article_020",
+      6.145251396648045,
+      5
+    ],
+    [
+      "article_021",
+      6.551724137931035,
+      6
+    ],
+    [
+      "article_022",
+      6.211180124223603,
+      10
+    ],
+    [
+      "article_023",
+      10.30640668523677,
+      13
+    ],
+    [
+      "article_024",
+      0.0,
+      0
+    ],
+    [
+      "article_025",
+      0.0,
+      0
+    ],
+    [
+      "article_026",
+      1.8691588785046729,
+      4
+    ],
+    [
+      "article_027",
+      1.9073569482288828,
+      4
+    ],
+    [
+      "article_028",
+      6.837606837606837,
+      4
+    ],
+    [
+      "article_029",
+      2.464788732394366,
+      4
+    ],
+    [
+      "article_030",
+      0.3367003367003367,
+      1
+    ],
+    [
+      "article_031",
+      3.7162162162162162,
+      6
+    ],
+    [
+      "article_032",
+      6.484641638225256,
+      4
+    ],
+    [
+      "article_033",
+      2.989130434782609,
+      3
+    ],
+    [
+      "article_034",
+      1.02880658436214,
+      2
+    ],
+    [
+      "article_035",
+      0.33783783783783783,
+      1
+    ],
+    [
+      "article_036",
+      9.642857142857142,
+      4
+    ],
+    [
+      "article_037",
+      1.183431952662722,
+      4
+    ],
+    [
+      "article_038",
+      3.4965034965034967,
+      6
+    ],
+    [
+      "article_039",
+      4.838709677419355,
+      2
+    ],
+    [
+      "article_040",
+      2.0408163265306123,
+      3
+    ]
+  ],
+  "hard_fail": [],
+  "costs": [
+    [
+      "article_001",
+      3129,
+      8173,
+      1,
+      null
+    ],
+    [
+      "article_002",
+      2881,
+      4749,
+      1,
+      null
+    ],
+    [
+      "article_003",
+      2115,
+      7867,
+      1,
+      null
+    ],
+    [
+      "article_004",
+      1511,
+      7353,
+      1,
+      null
+    ],
+    [
+      "article_005",
+      2590,
+      6161,
+      1,
+      null
+    ],
+    [
+      "article_006",
+      2521,
+      1687,
+      1,
+      null
+    ],
+    [
+      "article_007",
+      2375,
+      5615,
+      1,
+      null
+    ],
+    [
+      "article_008",
+      4192,
+      3173,
+      1,
+      null
+    ],
+    [
+      "article_009",
+      2559,
+      11518,
+      1,
+      null
+    ],
+    [
+      "article_010",
+      1450,
+      2811,
+      1,
+      null
+    ],
+    [
+      "article_011",
+      2506,
+      3446,
+      1,
+      null
+    ],
+    [
+      "article_012",
+      3527,
+      6231,
+      1,
+      null
+    ],
+    [
+      "article_013",
+      2402,
+      3162,
+      1,
+      null
+    ],
+    [
+      "article_014",
+      2155,
+      914,
+      1,
+      null
+    ],
+    [
+      "article_015",
+      3637,
+      16620,
+      2,
+      null
+    ],
+    [
+      "article_016",
+      3279,
+      4802,
+      1,
+      null
+    ],
+    [
+      "article_017",
+      2223,
+      7203,
+      1,
+      null
+    ],
+    [
+      "article_018",
+      2624,
+      5118,
+      1,
+      null
+    ],
+    [
+      "article_019",
+      2472,
+      4745,
+      1,
+      null
+    ],
+    [
+      "article_020",
+      1929,
+      3608,
+      1,
+      null
+    ],
+    [
+      "article_021",
+      3528,
+      8952,
+      1,
+      null
+    ],
+    [
+      "article_022",
+      1787,
+      8309,
+      1,
+      null
+    ],
+    [
+      "article_023",
+      5038,
+      17660,
+      2,
+      null
+    ],
+    [
+      "article_024",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed: litellm.BadRequestError: OpenAIException - litellm.BadRequestError: GroqException - {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}}\n. Received Mod"
+    ],
+    [
+      "article_025",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed: litellm.BadRequestError: OpenAIException - litellm.BadRequestError: GroqException - {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}}\n. Received Mod"
+    ],
+    [
+      "article_026",
+      2137,
+      4626,
+      1,
+      null
+    ],
+    [
+      "article_027",
+      1890,
+      6556,
+      1,
+      null
+    ],
+    [
+      "article_028",
+      2018,
+      3048,
+      1,
+      null
+    ],
+    [
+      "article_029",
+      2541,
+      7202,
+      1,
+      null
+    ],
+    [
+      "article_030",
+      2124,
+      3621,
+      1,
+      null
+    ],
+    [
+      "article_031",
+      2027,
+      5987,
+      1,
+      null
+    ],
+    [
+      "article_032",
+      2007,
+      9561,
+      1,
+      null
+    ],
+    [
+      "article_033",
+      3411,
+      4177,
+      1,
+      null
+    ],
+    [
+      "article_034",
+      3250,
+      7716,
+      1,
+      null
+    ],
+    [
+      "article_035",
+      2140,
+      2383,
+      1,
+      null
+    ],
+    [
+      "article_036",
+      2918,
+      7585,
+      1,
+      null
+    ],
+    [
+      "article_037",
+      3275,
+      4663,
+      1,
+      null
+    ],
+    [
+      "article_038",
+      3727,
+      8169,
+      1,
+      null
+    ],
+    [
+      "article_039",
+      2707,
+      7945,
+      1,
+      null
+    ],
+    [
+      "article_040",
+      1767,
+      3399,
+      1,
+      null
+    ]
+  ]
+}

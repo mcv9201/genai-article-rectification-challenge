@@ -1,51 +1,39 @@
 """
 Article Rectification System
 
-This is where you implement your article rectification logic.
-The run() function receives AI-generated content and should return the corrected version.
+run() receives an AI-generated article and its source text and returns the rectified article.
+The heavy lifting lives in the `editor/` package:
 
-Feel free to:
-- Add additional modules, classes, or helper functions
-- Load and compare with source articles
-- Implement multi-step validation and correction strategies
-- Use multiple LLM calls or different models
-- Add confidence scoring and logging
+  1. preprocess   - strip the trailing "**Error Annotations:**" block (never shown to the LLM)
+  2. propose      - the LLM compares article vs source and returns minimal find/replace edits as JSON
+  3. validate     - each edit is checked against the source without the LLM (evidence / new-token check,
+                    size limits, exact location in the article)
+  4. apply        - accepted edits are spliced in with string replacement; nothing else changes
+  5. second pass  - articles with many errors get one more detection pass on the patched text
 """
 
 from dotenv import load_dotenv
-from litellm import completion
-import os
+
+from editor.pipeline import rectify
+from editor.preprocess import strip_annotations
 
 load_dotenv()
 
-def run(ai_generated_content: str) -> str:
+
+def run(ai_generated_content: str, source_content: str = None, article_id: str = "article") -> str:
     """
     Rectify an AI-generated article.
-    
+
     Args:
         ai_generated_content: The AI-generated article text to be corrected
-        
+        source_content: The ground-truth source text the article was generated from
+        article_id: Used for logging only
+
     Returns:
         str: The rectified article content
     """
-    # Create a simple prompt to fix issues
-    prompt = (
-        "Fix all issues in the following article:\n\n"
-        f"{ai_generated_content}\n\n"
-        
-        "Return only the corrected article text."
-    )
-
-    # Call LLM to rectify the article
-    response = completion(
-        model=os.getenv('LLM_MODEL_NAME'),
-        messages=[
-            {"role": "user", "content": prompt}
-        ],
-        api_key=os.getenv('LLM_API_KEY'),
-        api_base=os.getenv('LLM_API_BASE')
-    )
-    
-    rectified_content = response.choices[0].message.content.strip()
-    return rectified_content    
-
+    if not source_content:
+        # Without a source there is nothing to verify against: only remove the annotation block.
+        return strip_annotations(ai_generated_content)
+    rectified, _log = rectify(ai_generated_content, source_content, article_id)
+    return rectified

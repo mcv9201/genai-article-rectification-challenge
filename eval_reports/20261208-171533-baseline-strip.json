@@ -1,0 +1,1670 @@
+{
+  "summary": {
+    "A_all": {
+      "n": 10,
+      "edit_recall": 0.0,
+      "edit_precision": 0.0,
+      "fix_exact": 0.0,
+      "sim": 0.9479542834134421,
+      "sim_baseline": 0.9479542834134421
+    },
+    "A_clean": {
+      "n": 7,
+      "edit_recall": 0.0,
+      "edit_precision": 0.0,
+      "fix_exact": 0.0,
+      "sim": 0.9746963470541269,
+      "sim_baseline": 0.9746963470541269
+    },
+    "B": {
+      "articles": 98,
+      "annotated": 415,
+      "located": 363,
+      "recall": 0.0,
+      "fix_correct": 0.0,
+      "fix_eligible": 338,
+      "our_edits": 0,
+      "unannotated_edits": 0
+    },
+    "C": {
+      "median_pct_changed": 0.0,
+      "p90_pct_changed": 0.0,
+      "over_15pct": []
+    },
+    "D": [
+      [
+        "article_033",
+        [
+          "annotation/JSON leftovers"
+        ]
+      ],
+      [
+        "article_100",
+        [
+          "annotation/JSON leftovers"
+        ]
+      ]
+    ]
+  },
+  "ref_rows": [
+    {
+      "id": "article_001",
+      "gold": 10,
+      "ours": 0,
+      "recall_hits": 0,
+      "precision_hits": 0,
+      "fix_exact": 0,
+      "sim": 0.9405405405405406,
+      "sim_baseline": 0.9405405405405406
+    },
+    {
+      "id": "article_002",
+      "gold": 4,
+      "ours": 0,
+      "recall_hits": 0,
+      "precision_hits": 0,
+      "fix_exact": 0,
+      "sim": 0.9795221843003413,
+      "sim_baseline": 0.9795221843003413
+    },
+    {
+      "id": "article_003",
+      "gold": 6,
+      "ours": 0,
+      "recall_hits": 0,
+      "precision_hits": 0,
+      "fix_exact": 0,
+      "sim": 0.9750367107195301,
+      "sim_baseline": 0.9750367107195301
+    },
+    {
+      "id": "article_004",
+      "gold": 32,
+      "ours": 0,
+      "recall_hits": 0,
+      "precision_hits": 0,
+      "fix_exact": 0,
+      "sim": 0.7232,
+      "sim_baseline": 0.7232
+    },
+    {
+      "id": "article_005",
+      "gold": 7,
+      "ours": 0,
+      "recall_hits": 0,
+      "precision_hits": 0,
+      "fix_exact": 0,
+      "sim": 0.9471947194719472,
+      "sim_baseline": 0.9471947194719472
+    },
+    {
+      "id": "article_006",
+      "gold": 4,
+      "ours": 0,
+      "recall_hits": 0,
+      "precision_hits": 0,
+      "fix_exact": 0,
+      "sim": 0.98989898989899,
+      "sim_baseline": 0.98989898989899
+    },
+    {
+      "id": "article_007",
+      "gold": 7,
+      "ours": 0,
+      "recall_hits": 0,
+      "precision_hits": 0,
+      "fix_exact": 0,
+      "sim": 0.9635036496350365,
+      "sim_baseline": 0.9635036496350365
+    },
+    {
+      "id": "article_008",
+      "gold": 2,
+      "ours": 0,
+      "recall_hits": 0,
+      "precision_hits": 0,
+      "fix_exact": 0,
+      "sim": 0.9922279792746114,
+      "sim_baseline": 0.9922279792746114
+    },
+    {
+      "id": "article_009",
+      "gold": 3,
+      "ours": 0,
+      "recall_hits": 0,
+      "precision_hits": 0,
+      "fix_exact": 0,
+      "sim": 0.9929278642149929,
+      "sim_baseline": 0.9929278642149929
+    },
+    {
+      "id": "article_010",
+      "gold": 3,
+      "ours": 0,
+      "recall_hits": 0,
+      "precision_hits": 0,
+      "fix_exact": 0,
+      "sim": 0.9754901960784313,
+      "sim_baseline": 0.9754901960784313
+    }
+  ],
+  "ann_rows": [
+    {
+      "id": "article_004",
+      "annotated": 16,
+      "located": 16,
+      "touched": 0,
+      "fix_eligible": 12,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_005",
+      "annotated": 4,
+      "located": 3,
+      "touched": 0,
+      "fix_eligible": 3,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_006",
+      "annotated": 2,
+      "located": 0,
+      "touched": 0,
+      "fix_eligible": 0,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_007",
+      "annotated": 5,
+      "located": 5,
+      "touched": 0,
+      "fix_eligible": 5,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_008",
+      "annotated": 2,
+      "located": 2,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_009",
+      "annotated": 3,
+      "located": 3,
+      "touched": 0,
+      "fix_eligible": 3,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_010",
+      "annotated": 3,
+      "located": 3,
+      "touched": 0,
+      "fix_eligible": 3,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_011",
+      "annotated": 4,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_012",
+      "annotated": 5,
+      "located": 5,
+      "touched": 0,
+      "fix_eligible": 5,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_013",
+      "annotated": 1,
+      "located": 0,
+      "touched": 0,
+      "fix_eligible": 0,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_014",
+      "annotated": 1,
+      "located": 0,
+      "touched": 0,
+      "fix_eligible": 0,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_015",
+      "annotated": 13,
+      "located": 11,
+      "touched": 0,
+      "fix_eligible": 10,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_016",
+      "annotated": 3,
+      "located": 3,
+      "touched": 0,
+      "fix_eligible": 3,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_017",
+      "annotated": 4,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_018",
+      "annotated": 2,
+      "located": 2,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_019",
+      "annotated": 4,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_020",
+      "annotated": 5,
+      "located": 5,
+      "touched": 0,
+      "fix_eligible": 5,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_021",
+      "annotated": 4,
+      "located": 3,
+      "touched": 0,
+      "fix_eligible": 3,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_022",
+      "annotated": 2,
+      "located": 0,
+      "touched": 0,
+      "fix_eligible": 0,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_023",
+      "annotated": 5,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_024",
+      "annotated": 16,
+      "located": 15,
+      "touched": 0,
+      "fix_eligible": 14,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_025",
+      "annotated": 19,
+      "located": 19,
+      "touched": 0,
+      "fix_eligible": 18,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_026",
+      "annotated": 4,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_027",
+      "annotated": 4,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 3,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_028",
+      "annotated": 4,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 3,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_029",
+      "annotated": 2,
+      "located": 2,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_030",
+      "annotated": 1,
+      "located": 1,
+      "touched": 0,
+      "fix_eligible": 1,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_031",
+      "annotated": 5,
+      "located": 5,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_032",
+      "annotated": 1,
+      "located": 1,
+      "touched": 0,
+      "fix_eligible": 1,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_034",
+      "annotated": 1,
+      "located": 1,
+      "touched": 0,
+      "fix_eligible": 1,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_035",
+      "annotated": 1,
+      "located": 1,
+      "touched": 0,
+      "fix_eligible": 1,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_036",
+      "annotated": 2,
+      "located": 2,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_037",
+      "annotated": 4,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_038",
+      "annotated": 3,
+      "located": 3,
+      "touched": 0,
+      "fix_eligible": 3,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_039",
+      "annotated": 3,
+      "located": 3,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_040",
+      "annotated": 3,
+      "located": 3,
+      "touched": 0,
+      "fix_eligible": 3,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_041",
+      "annotated": 3,
+      "located": 3,
+      "touched": 0,
+      "fix_eligible": 3,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_042",
+      "annotated": 4,
+      "located": 1,
+      "touched": 0,
+      "fix_eligible": 1,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_043",
+      "annotated": 1,
+      "located": 1,
+      "touched": 0,
+      "fix_eligible": 1,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_044",
+      "annotated": 2,
+      "located": 2,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_045",
+      "annotated": 1,
+      "located": 0,
+      "touched": 0,
+      "fix_eligible": 0,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_046",
+      "annotated": 2,
+      "located": 2,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_047",
+      "annotated": 21,
+      "located": 20,
+      "touched": 0,
+      "fix_eligible": 19,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_048",
+      "annotated": 2,
+      "located": 2,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_049",
+      "annotated": 5,
+      "located": 5,
+      "touched": 0,
+      "fix_eligible": 5,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_050",
+      "annotated": 16,
+      "located": 14,
+      "touched": 0,
+      "fix_eligible": 14,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_051",
+      "annotated": 3,
+      "located": 3,
+      "touched": 0,
+      "fix_eligible": 3,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_052",
+      "annotated": 4,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_054",
+      "annotated": 5,
+      "located": 5,
+      "touched": 0,
+      "fix_eligible": 5,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_055",
+      "annotated": 2,
+      "located": 2,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_056",
+      "annotated": 5,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_057",
+      "annotated": 13,
+      "located": 13,
+      "touched": 0,
+      "fix_eligible": 13,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_058",
+      "annotated": 4,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_059",
+      "annotated": 2,
+      "located": 2,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_060",
+      "annotated": 1,
+      "located": 0,
+      "touched": 0,
+      "fix_eligible": 0,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_061",
+      "annotated": 5,
+      "located": 5,
+      "touched": 0,
+      "fix_eligible": 5,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_062",
+      "annotated": 2,
+      "located": 2,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_063",
+      "annotated": 4,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_064",
+      "annotated": 2,
+      "located": 2,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_065",
+      "annotated": 3,
+      "located": 3,
+      "touched": 0,
+      "fix_eligible": 3,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_066",
+      "annotated": 2,
+      "located": 2,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_067",
+      "annotated": 2,
+      "located": 0,
+      "touched": 0,
+      "fix_eligible": 0,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_068",
+      "annotated": 3,
+      "located": 1,
+      "touched": 0,
+      "fix_eligible": 1,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_069",
+      "annotated": 5,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_070",
+      "annotated": 4,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_071",
+      "annotated": 1,
+      "located": 1,
+      "touched": 0,
+      "fix_eligible": 1,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_072",
+      "annotated": 1,
+      "located": 1,
+      "touched": 0,
+      "fix_eligible": 1,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_073",
+      "annotated": 2,
+      "located": 1,
+      "touched": 0,
+      "fix_eligible": 1,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_074",
+      "annotated": 2,
+      "located": 2,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_075",
+      "annotated": 16,
+      "located": 0,
+      "touched": 0,
+      "fix_eligible": 0,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_076",
+      "annotated": 1,
+      "located": 1,
+      "touched": 0,
+      "fix_eligible": 1,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_077",
+      "annotated": 5,
+      "located": 2,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_078",
+      "annotated": 2,
+      "located": 2,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_079",
+      "annotated": 1,
+      "located": 1,
+      "touched": 0,
+      "fix_eligible": 1,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_080",
+      "annotated": 5,
+      "located": 5,
+      "touched": 0,
+      "fix_eligible": 5,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_081",
+      "annotated": 13,
+      "located": 13,
+      "touched": 0,
+      "fix_eligible": 9,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_082",
+      "annotated": 2,
+      "located": 0,
+      "touched": 0,
+      "fix_eligible": 0,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_083",
+      "annotated": 3,
+      "located": 3,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_084",
+      "annotated": 4,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_085",
+      "annotated": 3,
+      "located": 3,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_086",
+      "annotated": 2,
+      "located": 2,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_087",
+      "annotated": 5,
+      "located": 5,
+      "touched": 0,
+      "fix_eligible": 5,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_088",
+      "annotated": 5,
+      "located": 5,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_089",
+      "annotated": 5,
+      "located": 5,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_090",
+      "annotated": 3,
+      "located": 3,
+      "touched": 0,
+      "fix_eligible": 3,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_091",
+      "annotated": 1,
+      "located": 0,
+      "touched": 0,
+      "fix_eligible": 0,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_092",
+      "annotated": 4,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_093",
+      "annotated": 3,
+      "located": 3,
+      "touched": 0,
+      "fix_eligible": 3,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_094",
+      "annotated": 2,
+      "located": 2,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_095",
+      "annotated": 4,
+      "located": 1,
+      "touched": 0,
+      "fix_eligible": 0,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_096",
+      "annotated": 1,
+      "located": 1,
+      "touched": 0,
+      "fix_eligible": 1,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_097",
+      "annotated": 1,
+      "located": 1,
+      "touched": 0,
+      "fix_eligible": 1,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_098",
+      "annotated": 3,
+      "located": 3,
+      "touched": 0,
+      "fix_eligible": 3,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_099",
+      "annotated": 1,
+      "located": 1,
+      "touched": 0,
+      "fix_eligible": 1,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_101",
+      "annotated": 14,
+      "located": 14,
+      "touched": 0,
+      "fix_eligible": 10,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_102",
+      "annotated": 4,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_103",
+      "annotated": 2,
+      "located": 2,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_104",
+      "annotated": 5,
+      "located": 5,
+      "touched": 0,
+      "fix_eligible": 5,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    }
+  ],
+  "preservation": [
+    [
+      "article_001",
+      0.0,
+      0
+    ],
+    [
+      "article_002",
+      0.0,
+      0
+    ],
+    [
+      "article_003",
+      0.0,
+      0
+    ],
+    [
+      "article_004",
+      0.0,
+      0
+    ],
+    [
+      "article_005",
+      0.0,
+      0
+    ],
+    [
+      "article_006",
+      0.0,
+      0
+    ],
+    [
+      "article_007",
+      0.0,
+      0
+    ],
+    [
+      "article_008",
+      0.0,
+      0
+    ],
+    [
+      "article_009",
+      0.0,
+      0
+    ],
+    [
+      "article_010",
+      0.0,
+      0
+    ],
+    [
+      "article_011",
+      0.0,
+      0
+    ],
+    [
+      "article_012",
+      0.0,
+      0
+    ],
+    [
+      "article_013",
+      0.0,
+      0
+    ],
+    [
+      "article_014",
+      0.0,
+      0
+    ],
+    [
+      "article_015",
+      0.0,
+      0
+    ],
+    [
+      "article_016",
+      0.0,
+      0
+    ],
+    [
+      "article_017",
+      0.0,
+      0
+    ],
+    [
+      "article_018",
+      0.0,
+      0
+    ],
+    [
+      "article_019",
+      0.0,
+      0
+    ],
+    [
+      "article_020",
+      0.0,
+      0
+    ],
+    [
+      "article_021",
+      0.0,
+      0
+    ],
+    [
+      "article_022",
+      0.0,
+      0
+    ],
+    [
+      "article_023",
+      0.0,
+      0
+    ],
+    [
+      "article_024",
+      0.0,
+      0
+    ],
+    [
+      "article_025",
+      0.0,
+      0
+    ],
+    [
+      "article_026",
+      0.0,
+      0
+    ],
+    [
+      "article_027",
+      0.0,
+      0
+    ],
+    [
+      "article_028",
+      0.0,
+      0
+    ],
+    [
+      "article_029",
+      0.0,
+      0
+    ],
+    [
+      "article_030",
+      0.0,
+      0
+    ],
+    [
+      "article_031",
+      0.0,
+      0
+    ],
+    [
+      "article_032",
+      0.0,
+      0
+    ],
+    [
+      "article_033",
+      0.0,
+      0
+    ],
+    [
+      "article_034",
+      0.0,
+      0
+    ],
+    [
+      "article_035",
+      0.0,
+      0
+    ],
+    [
+      "article_036",
+      0.0,
+      0
+    ],
+    [
+      "article_037",
+      0.0,
+      0
+    ],
+    [
+      "article_038",
+      0.0,
+      0
+    ],
+    [
+      "article_039",
+      0.0,
+      0
+    ],
+    [
+      "article_040",
+      0.0,
+      0
+    ],
+    [
+      "article_041",
+      0.0,
+      0
+    ],
+    [
+      "article_042",
+      0.0,
+      0
+    ],
+    [
+      "article_043",
+      0.0,
+      0
+    ],
+    [
+      "article_044",
+      0.0,
+      0
+    ],
+    [
+      "article_045",
+      0.0,
+      0
+    ],
+    [
+      "article_046",
+      0.0,
+      0
+    ],
+    [
+      "article_047",
+      0.0,
+      0
+    ],
+    [
+      "article_048",
+      0.0,
+      0
+    ],
+    [
+      "article_049",
+      0.0,
+      0
+    ],
+    [
+      "article_050",
+      0.0,
+      0
+    ],
+    [
+      "article_051",
+      0.0,
+      0
+    ],
+    [
+      "article_052",
+      0.0,
+      0
+    ],
+    [
+      "article_053",
+      0.0,
+      0
+    ],
+    [
+      "article_054",
+      0.0,
+      0
+    ],
+    [
+      "article_055",
+      0.0,
+      0
+    ],
+    [
+      "article_056",
+      0.0,
+      0
+    ],
+    [
+      "article_057",
+      0.0,
+      0
+    ],
+    [
+      "article_058",
+      0.0,
+      0
+    ],
+    [
+      "article_059",
+      0.0,
+      0
+    ],
+    [
+      "article_060",
+      0.0,
+      0
+    ],
+    [
+      "article_061",
+      0.0,
+      0
+    ],
+    [
+      "article_062",
+      0.0,
+      0
+    ],
+    [
+      "article_063",
+      0.0,
+      0
+    ],
+    [
+      "article_064",
+      0.0,
+      0
+    ],
+    [
+      "article_065",
+      0.0,
+      0
+    ],
+    [
+      "article_066",
+      0.0,
+      0
+    ],
+    [
+      "article_067",
+      0.0,
+      0
+    ],
+    [
+      "article_068",
+      0.0,
+      0
+    ],
+    [
+      "article_069",
+      0.0,
+      0
+    ],
+    [
+      "article_070",
+      0.0,
+      0
+    ],
+    [
+      "article_071",
+      0.0,
+      0
+    ],
+    [
+      "article_072",
+      0.0,
+      0
+    ],
+    [
+      "article_073",
+      0.0,
+      0
+    ],
+    [
+      "article_074",
+      0.0,
+      0
+    ],
+    [
+      "article_075",
+      0.0,
+      0
+    ],
+    [
+      "article_076",
+      0.0,
+      0
+    ],
+    [
+      "article_077",
+      0.0,
+      0
+    ],
+    [
+      "article_078",
+      0.0,
+      0
+    ],
+    [
+      "article_079",
+      0.0,
+      0
+    ],
+    [
+      "article_080",
+      0.0,
+      0
+    ],
+    [
+      "article_081",
+      0.0,
+      0
+    ],
+    [
+      "article_082",
+      0.0,
+      0
+    ],
+    [
+      "article_083",
+      0.0,
+      0
+    ],
+    [
+      "article_084",
+      0.0,
+      0
+    ],
+    [
+      "article_085",
+      0.0,
+      0
+    ],
+    [
+      "article_086",
+      0.0,
+      0
+    ],
+    [
+      "article_087",
+      0.0,
+      0
+    ],
+    [
+      "article_088",
+      0.0,
+      0
+    ],
+    [
+      "article_089",
+      0.0,
+      0
+    ],
+    [
+      "article_090",
+      0.0,
+      0
+    ],
+    [
+      "article_091",
+      0.0,
+      0
+    ],
+    [
+      "article_092",
+      0.0,
+      0
+    ],
+    [
+      "article_093",
+      0.0,
+      0
+    ],
+    [
+      "article_094",
+      0.0,
+      0
+    ],
+    [
+      "article_095",
+      0.0,
+      0
+    ],
+    [
+      "article_096",
+      0.0,
+      0
+    ],
+    [
+      "article_097",
+      0.0,
+      0
+    ],
+    [
+      "article_098",
+      0.0,
+      0
+    ],
+    [
+      "article_099",
+      0.0,
+      0
+    ],
+    [
+      "article_100",
+      0.0,
+      0
+    ],
+    [
+      "article_101",
+      0.0,
+      0
+    ],
+    [
+      "article_102",
+      0.0,
+      0
+    ],
+    [
+      "article_103",
+      0.0,
+      0
+    ],
+    [
+      "article_104",
+      0.0,
+      0
+    ]
+  ],
+  "hard_fail": [
+    [
+      "article_033",
+      [
+        "annotation/JSON leftovers"
+      ]
+    ],
+    [
+      "article_100",
+      [
+        "annotation/JSON leftovers"
+      ]
+    ]
+  ],
+  "costs": []
+}

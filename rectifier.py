@@ -1,7 +1,9 @@
 import json
 import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from rectification_system import run
+from editor.preprocess import strip_annotations
 
 def get_article_mapping(article_id: str):
     # Load article mapping to get file paths
@@ -22,6 +24,12 @@ def get_ai_generated_article(article_id: str):
     with open(fpath, 'r', encoding='utf-8') as f:
         article = f.read()
     return article
+
+def get_source_article(article_id: str):
+    # Read the ground-truth source article
+    fpath = get_article_mapping(article_id)['source_file']
+    with open(fpath, 'r', encoding='utf-8') as f:
+        return f.read()
 
 def save_rectified_article(article_id: str, rectified_content: str):
     mapping = get_article_mapping(article_id)
@@ -48,7 +56,13 @@ def rectify_article(article_id: str):
     ai_generated_content = get_ai_generated_article(article_id)
     
     # PLUG YOUR CUSTOM RECTIFIER HERE
-    rectified_content = run(ai_generated_content)
+    try:
+        source_content = get_source_article(article_id)
+        rectified_content = run(ai_generated_content, source_content, article_id)
+    except Exception as e:
+        # Never leave an article without output: fall back to the article minus its annotation block.
+        print(f"! {article_id}: rectifier failed ({e}); saving annotation-stripped original")
+        rectified_content = strip_annotations(ai_generated_content)
     ###################################
     
     save_rectified_article(article_id, rectified_content)
@@ -83,7 +97,7 @@ def test_rectifier(count: int):
             print(f"✗ Error processing {article_id}: {str(e)}")
 
 
-def rectify_all():
+def rectify_all(workers: int = 6):
     """
     Generate rectified articles for all 100 articles.
     """
@@ -93,15 +107,17 @@ def rectify_all():
     
     total = len(articles)
     
-    for i, article in enumerate(articles):
-        article_id = article['article_id']
-        
-        print(f"\nProcessing {article_id} ({i+1}/{total})...")
-        
+    def _one(article_id):
         try:
             rectify_article(article_id)
         except Exception as e:
             print(f"✗ Error processing {article_id}: {str(e)}")
+
+    # Articles are independent, so process a few in parallel.
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
+        futures = [pool.submit(_one, a['article_id']) for a in articles]
+        for _ in as_completed(futures):
+            pass
     
     print(f"\n{'='*50}")
     print(f"Completed! Processed {total} articles.")
@@ -118,6 +134,12 @@ if __name__ == "__main__":
         help='Command to execute: "test" to process first 16 articles, "rectify-all" to process all 100 articles'
     )
     parser.add_argument(
+        '--workers',
+        type=int,
+        default=6,
+        help='Articles processed in parallel for "rectify-all" (default: 6)'
+    )
+    parser.add_argument(
         '--count',
         type=int,
         default=16,
@@ -130,5 +152,10 @@ if __name__ == "__main__":
         print(f"Testing rectification system on first {args.count} articles...")
         test_rectifier(count=args.count)
     elif args.command == 'rectify-all':
-        print("Processing all 100 articles...")
-        rectify_all()
+        print("Processing all 104 articles...")
+        rectify_all(workers=args.workers)
+        try:
+            from editor.llm import USAGE
+            print(f"LLM usage: {USAGE}")
+        except Exception:
+            pass

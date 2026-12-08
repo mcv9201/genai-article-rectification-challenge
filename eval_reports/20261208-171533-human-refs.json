@@ -1,0 +1,266 @@
+{
+  "summary": {
+    "A_all": {
+      "n": 10,
+      "edit_recall": 1.0,
+      "edit_precision": 1.0,
+      "fix_exact": 1.0,
+      "sim": 1.0,
+      "sim_baseline": 0.9479542834134421
+    },
+    "A_clean": {
+      "n": 7,
+      "edit_recall": 1.0,
+      "edit_precision": 1.0,
+      "fix_exact": 1.0,
+      "sim": 1.0,
+      "sim_baseline": 0.9746963470541269
+    },
+    "B": {
+      "articles": 7,
+      "annotated": 35,
+      "located": 32,
+      "recall": 1.0,
+      "fix_correct": 0.75,
+      "fix_eligible": 28,
+      "our_edits": 58,
+      "unannotated_edits": 8
+    },
+    "C": {
+      "median_pct_changed": 2.700416449765747,
+      "p90_pct_changed": 40.37267080745342,
+      "over_15pct": [
+        "article_004"
+      ]
+    },
+    "D": []
+  },
+  "ref_rows": [
+    {
+      "id": "article_001",
+      "gold": 10,
+      "ours": 10,
+      "recall_hits": 10,
+      "precision_hits": 10,
+      "fix_exact": 10,
+      "sim": 1.0,
+      "sim_baseline": 0.9405405405405406
+    },
+    {
+      "id": "article_002",
+      "gold": 4,
+      "ours": 4,
+      "recall_hits": 4,
+      "precision_hits": 4,
+      "fix_exact": 4,
+      "sim": 1.0,
+      "sim_baseline": 0.9795221843003413
+    },
+    {
+      "id": "article_003",
+      "gold": 6,
+      "ours": 6,
+      "recall_hits": 6,
+      "precision_hits": 6,
+      "fix_exact": 6,
+      "sim": 1.0,
+      "sim_baseline": 0.9750367107195301
+    },
+    {
+      "id": "article_004",
+      "gold": 32,
+      "ours": 32,
+      "recall_hits": 32,
+      "precision_hits": 32,
+      "fix_exact": 32,
+      "sim": 1.0,
+      "sim_baseline": 0.7232
+    },
+    {
+      "id": "article_005",
+      "gold": 7,
+      "ours": 7,
+      "recall_hits": 7,
+      "precision_hits": 7,
+      "fix_exact": 7,
+      "sim": 1.0,
+      "sim_baseline": 0.9471947194719472
+    },
+    {
+      "id": "article_006",
+      "gold": 4,
+      "ours": 4,
+      "recall_hits": 4,
+      "precision_hits": 4,
+      "fix_exact": 4,
+      "sim": 1.0,
+      "sim_baseline": 0.98989898989899
+    },
+    {
+      "id": "article_007",
+      "gold": 7,
+      "ours": 7,
+      "recall_hits": 7,
+      "precision_hits": 7,
+      "fix_exact": 7,
+      "sim": 1.0,
+      "sim_baseline": 0.9635036496350365
+    },
+    {
+      "id": "article_008",
+      "gold": 2,
+      "ours": 2,
+      "recall_hits": 2,
+      "precision_hits": 2,
+      "fix_exact": 2,
+      "sim": 1.0,
+      "sim_baseline": 0.9922279792746114
+    },
+    {
+      "id": "article_009",
+      "gold": 3,
+      "ours": 3,
+      "recall_hits": 3,
+      "precision_hits": 3,
+      "fix_exact": 3,
+      "sim": 1.0,
+      "sim_baseline": 0.9929278642149929
+    },
+    {
+      "id": "article_010",
+      "gold": 3,
+      "ours": 3,
+      "recall_hits": 3,
+      "precision_hits": 3,
+      "fix_exact": 3,
+      "sim": 1.0,
+      "sim_baseline": 0.9754901960784313
+    }
+  ],
+  "ann_rows": [
+    {
+      "id": "article_004",
+      "annotated": 16,
+      "located": 16,
+      "touched": 16,
+      "fix_eligible": 12,
+      "fix_correct": 6,
+      "unannotated_edits": 0,
+      "our_edits": 32
+    },
+    {
+      "id": "article_005",
+      "annotated": 4,
+      "located": 3,
+      "touched": 3,
+      "fix_eligible": 3,
+      "fix_correct": 3,
+      "unannotated_edits": 3,
+      "our_edits": 7
+    },
+    {
+      "id": "article_006",
+      "annotated": 2,
+      "located": 0,
+      "touched": 0,
+      "fix_eligible": 0,
+      "fix_correct": 0,
+      "unannotated_edits": 4,
+      "our_edits": 4
+    },
+    {
+      "id": "article_007",
+      "annotated": 5,
+      "located": 5,
+      "touched": 5,
+      "fix_eligible": 5,
+      "fix_correct": 5,
+      "unannotated_edits": 1,
+      "our_edits": 7
+    },
+    {
+      "id": "article_008",
+      "annotated": 2,
+      "located": 2,
+      "touched": 2,
+      "fix_eligible": 2,
+      "fix_correct": 2,
+      "unannotated_edits": 0,
+      "our_edits": 2
+    },
+    {
+      "id": "article_009",
+      "annotated": 3,
+      "located": 3,
+      "touched": 3,
+      "fix_eligible": 3,
+      "fix_correct": 2,
+      "unannotated_edits": 0,
+      "our_edits": 3
+    },
+    {
+      "id": "article_010",
+      "annotated": 3,
+      "located": 3,
+      "touched": 3,
+      "fix_eligible": 3,
+      "fix_correct": 3,
+      "unannotated_edits": 0,
+      "our_edits": 3
+    }
+  ],
+  "preservation": [
+    [
+      "article_001",
+      9.115281501340483,
+      10
+    ],
+    [
+      "article_002",
+      2.04778156996587,
+      4
+    ],
+    [
+      "article_003",
+      2.949852507374631,
+      6
+    ],
+    [
+      "article_004",
+      40.37267080745342,
+      32
+    ],
+    [
+      "article_005",
+      7.766990291262136,
+      7
+    ],
+    [
+      "article_006",
+      1.0101010101010102,
+      4
+    ],
+    [
+      "article_007",
+      4.014598540145985,
+      7
+    ],
+    [
+      "article_008",
+      0.7772020725388601,
+      2
+    ],
+    [
+      "article_009",
+      0.847457627118644,
+      3
+    ],
+    [
+      "article_010",
+      2.450980392156863,
+      3
+    ]
+  ],
+  "hard_fail": [],
+  "costs": []
+}

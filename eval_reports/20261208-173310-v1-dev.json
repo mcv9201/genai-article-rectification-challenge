@@ -1,0 +1,1172 @@
+{
+  "summary": {
+    "A_all": {
+      "n": 10,
+      "edit_recall": 0.41025641025641024,
+      "edit_precision": 0.7307692307692307,
+      "fix_exact": 0.4375,
+      "sim": 0.9360340712539275,
+      "sim_baseline": 0.9479542834134421
+    },
+    "A_clean": {
+      "n": 7,
+      "edit_recall": 0.24242424242424243,
+      "edit_precision": 0.6153846153846154,
+      "fix_exact": 0.75,
+      "sim": 0.9709384682115302,
+      "sim_baseline": 0.9746963470541269
+    },
+    "B": {
+      "articles": 37,
+      "annotated": 164,
+      "located": 151,
+      "recall": 0.3973509933774834,
+      "fix_correct": 0.16428571428571428,
+      "fix_eligible": 140,
+      "our_edits": 99,
+      "unannotated_edits": 24
+    },
+    "C": {
+      "median_pct_changed": 0.0,
+      "p90_pct_changed": 31.952662721893493,
+      "over_15pct": [
+        "article_004",
+        "article_014",
+        "article_015",
+        "article_024",
+        "article_028"
+      ]
+    },
+    "D": [
+      [
+        "article_014",
+        [
+          "line count 12->9"
+        ]
+      ],
+      [
+        "article_015",
+        [
+          "line count 24->20"
+        ]
+      ]
+    ],
+    "E": {
+      "articles": 40,
+      "prompt_tokens": 26391,
+      "completion_tokens": 27509,
+      "tokens_per_article": 1347.5,
+      "two_pass": 1,
+      "errors": [
+        [
+          "article_001",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6731, Requested 5092. Please try again in 28.6725s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_002",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6734, Requested 5757. Please try again in 33.682499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_003",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6712, Requested 4078. Please try again in 20.925s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_004",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4231, Requested 4263. Please try again in 3.705s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_006",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6729, Requested 4484. Please try again in 24.0975s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_007",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6731, Requested 4338. Please try again in 23.0175s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_009",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3818, Requested 4522. Please try again in 2.55s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_010",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3822, Requested 4326. Please try again in 1.109999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_011",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3818, Requested 5382. Please try again in 9s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_012",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3814, Requested 4476. Please try again in 2.175s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_013",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6558, Requested 5278. Please try again in 28.77s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_014",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7360, Requested 4719. Please try again in 30.592499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_015",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4224, Requested 4529. Please try again in 5.6475s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_016",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5340, Requested 6155. Please try again in 26.2125s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_017",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5337, Requested 5099. Please try again in 18.27s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_018",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5336, Requested 5500. Please try again in 21.27s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_019",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4985, Requested 4435. Please try again in 10.649999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_020",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6928, Requested 4845. Please try again in 28.2975s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_021",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6220, Requested 6404. Please try again in 34.68s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_022",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6226, Requested 5549. Please try again in 28.3125s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_023",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8010, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_024",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4127, Requested 4698. Please try again in 6.1875s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_025",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5109, Requested 6580. Please try again in 27.6675s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_026",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3877, Requested 5013. Please try again in 6.675s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_027",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4958, Requested 4766. Please try again in 12.93s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_029",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4948, Requested 6303. Please try again in 24.3825s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_030",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4190, Requested 7685. Please try again in 29.0625s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_032",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 2860, Requested 5769. Please try again in 4.7175s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_033",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 1597, Requested 7173. Please try again in 5.775s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_035",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6468, Requested 5016. Please try again in 26.13s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_036",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6212, Requested 5794. Please try again in 30.045s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_037",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8836, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_038",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5442, Requested 6603. Please try again in 30.3375s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ],
+        [
+          "article_039",
+          "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8268, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+        ]
+      ]
+    }
+  },
+  "ref_rows": [
+    {
+      "id": "article_001",
+      "gold": 10,
+      "ours": 0,
+      "recall_hits": 0,
+      "precision_hits": 0,
+      "fix_exact": 0,
+      "sim": 0.9405405405405406,
+      "sim_baseline": 0.9405405405405406
+    },
+    {
+      "id": "article_002",
+      "gold": 4,
+      "ours": 0,
+      "recall_hits": 0,
+      "precision_hits": 0,
+      "fix_exact": 0,
+      "sim": 0.9795221843003413,
+      "sim_baseline": 0.9795221843003413
+    },
+    {
+      "id": "article_003",
+      "gold": 6,
+      "ours": 0,
+      "recall_hits": 0,
+      "precision_hits": 0,
+      "fix_exact": 0,
+      "sim": 0.9750367107195301,
+      "sim_baseline": 0.9750367107195301
+    },
+    {
+      "id": "article_004",
+      "gold": 32,
+      "ours": 13,
+      "recall_hits": 24,
+      "precision_hits": 11,
+      "fix_exact": 8,
+      "sim": 0.6303030303030303,
+      "sim_baseline": 0.7232
+    },
+    {
+      "id": "article_005",
+      "gold": 7,
+      "ours": 11,
+      "recall_hits": 6,
+      "precision_hits": 6,
+      "fix_exact": 4,
+      "sim": 0.9131175468483816,
+      "sim_baseline": 0.9471947194719472
+    },
+    {
+      "id": "article_006",
+      "gold": 4,
+      "ours": 0,
+      "recall_hits": 0,
+      "precision_hits": 0,
+      "fix_exact": 0,
+      "sim": 0.98989898989899,
+      "sim_baseline": 0.98989898989899
+    },
+    {
+      "id": "article_007",
+      "gold": 7,
+      "ours": 0,
+      "recall_hits": 0,
+      "precision_hits": 0,
+      "fix_exact": 0,
+      "sim": 0.9635036496350365,
+      "sim_baseline": 0.9635036496350365
+    },
+    {
+      "id": "article_008",
+      "gold": 2,
+      "ours": 2,
+      "recall_hits": 2,
+      "precision_hits": 2,
+      "fix_exact": 2,
+      "sim": 1.0,
+      "sim_baseline": 0.9922279792746114
+    },
+    {
+      "id": "article_009",
+      "gold": 3,
+      "ours": 0,
+      "recall_hits": 0,
+      "precision_hits": 0,
+      "fix_exact": 0,
+      "sim": 0.9929278642149929,
+      "sim_baseline": 0.9929278642149929
+    },
+    {
+      "id": "article_010",
+      "gold": 3,
+      "ours": 0,
+      "recall_hits": 0,
+      "precision_hits": 0,
+      "fix_exact": 0,
+      "sim": 0.9754901960784313,
+      "sim_baseline": 0.9754901960784313
+    }
+  ],
+  "ann_rows": [
+    {
+      "id": "article_004",
+      "annotated": 16,
+      "located": 16,
+      "touched": 14,
+      "fix_eligible": 12,
+      "fix_correct": 4,
+      "unannotated_edits": 1,
+      "our_edits": 13
+    },
+    {
+      "id": "article_005",
+      "annotated": 4,
+      "located": 3,
+      "touched": 3,
+      "fix_eligible": 3,
+      "fix_correct": 2,
+      "unannotated_edits": 7,
+      "our_edits": 11
+    },
+    {
+      "id": "article_006",
+      "annotated": 2,
+      "located": 0,
+      "touched": 0,
+      "fix_eligible": 0,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_007",
+      "annotated": 5,
+      "located": 5,
+      "touched": 0,
+      "fix_eligible": 5,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_008",
+      "annotated": 2,
+      "located": 2,
+      "touched": 2,
+      "fix_eligible": 2,
+      "fix_correct": 2,
+      "unannotated_edits": 0,
+      "our_edits": 2
+    },
+    {
+      "id": "article_009",
+      "annotated": 3,
+      "located": 3,
+      "touched": 0,
+      "fix_eligible": 3,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_010",
+      "annotated": 3,
+      "located": 3,
+      "touched": 0,
+      "fix_eligible": 3,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_011",
+      "annotated": 4,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_012",
+      "annotated": 5,
+      "located": 5,
+      "touched": 0,
+      "fix_eligible": 5,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_013",
+      "annotated": 1,
+      "located": 0,
+      "touched": 0,
+      "fix_eligible": 0,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_014",
+      "annotated": 1,
+      "located": 0,
+      "touched": 0,
+      "fix_eligible": 0,
+      "fix_correct": 0,
+      "unannotated_edits": 4,
+      "our_edits": 4
+    },
+    {
+      "id": "article_015",
+      "annotated": 13,
+      "located": 11,
+      "touched": 11,
+      "fix_eligible": 10,
+      "fix_correct": 2,
+      "unannotated_edits": 5,
+      "our_edits": 23
+    },
+    {
+      "id": "article_016",
+      "annotated": 3,
+      "located": 3,
+      "touched": 0,
+      "fix_eligible": 3,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_017",
+      "annotated": 4,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_018",
+      "annotated": 2,
+      "located": 2,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_019",
+      "annotated": 4,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_020",
+      "annotated": 5,
+      "located": 5,
+      "touched": 5,
+      "fix_eligible": 5,
+      "fix_correct": 4,
+      "unannotated_edits": 1,
+      "our_edits": 6
+    },
+    {
+      "id": "article_021",
+      "annotated": 4,
+      "located": 3,
+      "touched": 0,
+      "fix_eligible": 3,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_022",
+      "annotated": 2,
+      "located": 0,
+      "touched": 0,
+      "fix_eligible": 0,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_023",
+      "annotated": 5,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_024",
+      "annotated": 16,
+      "located": 15,
+      "touched": 12,
+      "fix_eligible": 14,
+      "fix_correct": 0,
+      "unannotated_edits": 6,
+      "our_edits": 25
+    },
+    {
+      "id": "article_025",
+      "annotated": 19,
+      "located": 19,
+      "touched": 0,
+      "fix_eligible": 18,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_026",
+      "annotated": 4,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_027",
+      "annotated": 4,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 3,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_028",
+      "annotated": 4,
+      "located": 4,
+      "touched": 4,
+      "fix_eligible": 3,
+      "fix_correct": 1,
+      "unannotated_edits": 0,
+      "our_edits": 5
+    },
+    {
+      "id": "article_029",
+      "annotated": 2,
+      "located": 2,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_030",
+      "annotated": 1,
+      "located": 1,
+      "touched": 0,
+      "fix_eligible": 1,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_031",
+      "annotated": 5,
+      "located": 5,
+      "touched": 5,
+      "fix_eligible": 4,
+      "fix_correct": 4,
+      "unannotated_edits": 0,
+      "our_edits": 6
+    },
+    {
+      "id": "article_032",
+      "annotated": 1,
+      "located": 1,
+      "touched": 0,
+      "fix_eligible": 1,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_033",
+      "annotated": 3,
+      "located": 2,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_034",
+      "annotated": 1,
+      "located": 1,
+      "touched": 1,
+      "fix_eligible": 1,
+      "fix_correct": 1,
+      "unannotated_edits": 0,
+      "our_edits": 1
+    },
+    {
+      "id": "article_035",
+      "annotated": 1,
+      "located": 1,
+      "touched": 0,
+      "fix_eligible": 1,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_036",
+      "annotated": 2,
+      "located": 2,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_037",
+      "annotated": 4,
+      "located": 4,
+      "touched": 0,
+      "fix_eligible": 4,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_038",
+      "annotated": 3,
+      "located": 3,
+      "touched": 0,
+      "fix_eligible": 3,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_039",
+      "annotated": 3,
+      "located": 3,
+      "touched": 0,
+      "fix_eligible": 2,
+      "fix_correct": 0,
+      "unannotated_edits": 0,
+      "our_edits": 0
+    },
+    {
+      "id": "article_040",
+      "annotated": 3,
+      "located": 3,
+      "touched": 3,
+      "fix_eligible": 3,
+      "fix_correct": 3,
+      "unannotated_edits": 0,
+      "our_edits": 3
+    }
+  ],
+  "preservation": [
+    [
+      "article_001",
+      0.0,
+      0
+    ],
+    [
+      "article_002",
+      0.0,
+      0
+    ],
+    [
+      "article_003",
+      0.0,
+      0
+    ],
+    [
+      "article_004",
+      50.31055900621118,
+      13
+    ],
+    [
+      "article_005",
+      11.650485436893204,
+      11
+    ],
+    [
+      "article_006",
+      0.0,
+      0
+    ],
+    [
+      "article_007",
+      0.0,
+      0
+    ],
+    [
+      "article_008",
+      0.7772020725388601,
+      2
+    ],
+    [
+      "article_009",
+      0.0,
+      0
+    ],
+    [
+      "article_010",
+      0.0,
+      0
+    ],
+    [
+      "article_011",
+      0.0,
+      0
+    ],
+    [
+      "article_012",
+      0.0,
+      0
+    ],
+    [
+      "article_013",
+      0.0,
+      0
+    ],
+    [
+      "article_014",
+      76.74418604651163,
+      4
+    ],
+    [
+      "article_015",
+      41.02564102564103,
+      23
+    ],
+    [
+      "article_016",
+      0.0,
+      0
+    ],
+    [
+      "article_017",
+      0.0,
+      0
+    ],
+    [
+      "article_018",
+      0.0,
+      0
+    ],
+    [
+      "article_019",
+      0.0,
+      0
+    ],
+    [
+      "article_020",
+      7.262569832402234,
+      6
+    ],
+    [
+      "article_021",
+      0.0,
+      0
+    ],
+    [
+      "article_022",
+      0.0,
+      0
+    ],
+    [
+      "article_023",
+      0.0,
+      0
+    ],
+    [
+      "article_024",
+      31.952662721893493,
+      25
+    ],
+    [
+      "article_025",
+      0.0,
+      0
+    ],
+    [
+      "article_026",
+      0.0,
+      0
+    ],
+    [
+      "article_027",
+      0.0,
+      0
+    ],
+    [
+      "article_028",
+      16.23931623931624,
+      5
+    ],
+    [
+      "article_029",
+      0.0,
+      0
+    ],
+    [
+      "article_030",
+      0.0,
+      0
+    ],
+    [
+      "article_031",
+      3.7162162162162162,
+      6
+    ],
+    [
+      "article_032",
+      0.0,
+      0
+    ],
+    [
+      "article_033",
+      0.0,
+      0
+    ],
+    [
+      "article_034",
+      0.411522633744856,
+      1
+    ],
+    [
+      "article_035",
+      0.0,
+      0
+    ],
+    [
+      "article_036",
+      0.0,
+      0
+    ],
+    [
+      "article_037",
+      0.0,
+      0
+    ],
+    [
+      "article_038",
+      0.0,
+      0
+    ],
+    [
+      "article_039",
+      0.0,
+      0
+    ],
+    [
+      "article_040",
+      2.7210884353741496,
+      3
+    ]
+  ],
+  "hard_fail": [
+    [
+      "article_014",
+      [
+        "line count 12->9"
+      ]
+    ],
+    [
+      "article_015",
+      [
+        "line count 24->20"
+      ]
+    ]
+  ],
+  "costs": [
+    [
+      "article_001",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6731, Requested 5092. Please try again in 28.6725s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_002",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6734, Requested 5757. Please try again in 33.682499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_003",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6712, Requested 4078. Please try again in 20.925s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_004",
+      1407,
+      2980,
+      1,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4231, Requested 4263. Please try again in 3.705s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_005",
+      4982,
+      3819,
+      2,
+      null
+    ],
+    [
+      "article_006",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6729, Requested 4484. Please try again in 24.0975s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_007",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6731, Requested 4338. Please try again in 23.0175s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_008",
+      4088,
+      1053,
+      1,
+      null
+    ],
+    [
+      "article_009",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3818, Requested 4522. Please try again in 2.55s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_010",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3822, Requested 4326. Please try again in 1.109999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_011",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3818, Requested 5382. Please try again in 9s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_012",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3814, Requested 4476. Please try again in 2.175s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_013",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6558, Requested 5278. Please try again in 28.77s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_014",
+      2051,
+      2223,
+      1,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7360, Requested 4719. Please try again in 30.592499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_015",
+      1661,
+      3866,
+      1,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4224, Requested 4529. Please try again in 5.6475s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_016",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5340, Requested 6155. Please try again in 26.2125s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_017",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5337, Requested 5099. Please try again in 18.27s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_018",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5336, Requested 5500. Please try again in 21.27s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_019",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4985, Requested 4435. Please try again in 10.649999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_020",
+      1825,
+      1650,
+      1,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6928, Requested 4845. Please try again in 28.2975s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_021",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6220, Requested 6404. Please try again in 34.68s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_022",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6226, Requested 5549. Please try again in 28.3125s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_023",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8010, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_024",
+      1731,
+      5665,
+      1,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4127, Requested 4698. Please try again in 6.1875s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_025",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5109, Requested 6580. Please try again in 27.6675s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_026",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3877, Requested 5013. Please try again in 6.675s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_027",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4958, Requested 4766. Please try again in 12.93s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_028",
+      1914,
+      1428,
+      1,
+      null
+    ],
+    [
+      "article_029",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4948, Requested 6303. Please try again in 24.3825s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_030",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4190, Requested 7685. Please try again in 29.0625s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_031",
+      1923,
+      1508,
+      1,
+      null
+    ],
+    [
+      "article_032",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 2860, Requested 5769. Please try again in 4.7175s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_033",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 1597, Requested 7173. Please try again in 5.775s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_034",
+      3146,
+      1515,
+      1,
+      null
+    ],
+    [
+      "article_035",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6468, Requested 5016. Please try again in 26.13s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_036",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6212, Requested 5794. Please try again in 30.045s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_037",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8836, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_038",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5442, Requested 6603. Please try again in 30.3375s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_039",
+      0,
+      0,
+      0,
+      "LLMError: LLM call failed after 4 attempts: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4zzppetev0rm6hfja2na6g5` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8268, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    ],
+    [
+      "article_040",
+      1663,
+      1802,
+      1,
+      null
+    ]
+  ]
+}

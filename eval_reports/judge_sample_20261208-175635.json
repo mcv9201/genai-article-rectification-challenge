@@ -1,0 +1,1646 @@
+{
+  "items": [
+    {
+      "id": "article_077",
+      "k": 2,
+      "old": "15,000",
+      "new": "1500",
+      "pre": "company detailed its recommendation pipeline saying it tries to pull the best",
+      "post": "tweets from hundreds of millions through these sources for each request. ##",
+      "verdict": "supported",
+      "why": "Corrects tweet count to 1500",
+      "evidence": [
+        "“For each request, we attempt to extract the best 1500 Tweets from a pool of hundreds of millions through these sources.",
+        "In the blog post, the social media platform also revealed more about the recommendation pipeline.",
+        "The company, which originally released its algorithm code in 2023, stated that it was a ‘work in progress' and would continue to refine its approach."
+      ],
+      "human": "supported",
+      "note": ""
+    },
+    {
+      "id": "article_088",
+      "k": 2,
+      "old": "The format is inspired by Bigg Boss 7 (2013) and features a similar division between two groups: Rulers and Workers. However, unlike Bigg Boss 7, which focused on comfort versus discomfort, this new format emphasizes power versus survival. The Rulers live in a luxurious penthouse while the Workers live under harsh conditions without any money or power.",
+      "new": "",
+      "pre": "entered the reality TV space with his new show Rise & Fall.",
+      "post": "",
+      "verdict": "unsupported",
+      "why": "Format details not in source",
+      "evidence": [
+        "Meanwhile, Ashneer is back in the reality show space with his new show Rise & Fall, which is streaming on Amazon MX Player.",
+        "During an interview with Zoom, Ashneer looked back at sharing a stage with Salman on the set of the reality show Bigg Boss.",
+        "# Ashneer Grover feels Bigg Boss 18 outing with Salman Khan was turned into a controversy: ‘Mereko toh kuch tha bhi nahi’"
+      ],
+      "human": "unsupported",
+      "note": ""
+    },
+    {
+      "id": "article_012",
+      "k": 1,
+      "old": "145g,",
+      "new": "165g,",
+      "pre": "iPhone Air weighs around 145g ### Design The iPhone Air weighs around",
+      "post": "thanks to its titanium frame. It has a large 6.5-inch display with",
+      "verdict": "supported",
+      "why": "Source states 165 g weight",
+      "evidence": [
+        "The iPhone Air weighs 165 grams (5.8 ounces), and it comes with a 6.5-inch ProMotion display and a refresh rate of up to 120Hz.",
+        "Apple says the design is its “most durable” yet, featuring a ceramic shield that encloses a titanium frame on both sides.",
+        "Along with these upgrades, the iPhone Air comes with Apple’s new N1 chip design, which adds support for Wi-Fi 7, Bluetooth 6, and Thread."
+      ],
+      "human": "supported",
+      "note": ""
+    },
+    {
+      "id": "article_066",
+      "k": 0,
+      "old": "killed",
+      "new": "injured",
+      "pre": "## Ex-Nepal PM Jhalanath Khanal's wife",
+      "post": "amid protest arson ### Synopsis The wife of former Nepal Prime Minister",
+      "verdict": "supported",
+      "why": "Source corrects earlier death report, confirms she was injured",
+      "evidence": [
+        "Former Nepali Prime Minister Jhalanath Khanal’s wife, Rajyalaxmi Chitrakar, was killed in a fire set at their house by protesters, according to a report.",
+        "Rajyalaxmi Chitrakar, the wife of former Nepali Prime Minister Jhalanath Khanal, has been killed in a fire set at their house by protesters, according to a report.",
+        "Former Nepal Prime Minister Jhalanath Khanal’s wife, Rabi Laxmi Chitrakar, is undergoing treatment and her condition is improving, said Khanal’s personal secretary Krishna Bhattarai while sharing her health update."
+      ],
+      "human": "supported",
+      "note": ""
+    },
+    {
+      "id": "article_095",
+      "k": 7,
+      "old": "fired",
+      "new": "laid-off",
+      "pre": "workers claim that over 3,000 people have been impacted. Most of the",
+      "post": "employees received no severance packages. The layoffs span multiple locations including Austin,",
+      "verdict": "supported",
+      "why": "Source uses 'laid-off' not 'fired'",
+      "evidence": [
+        "Most of the laid-off employees received severance packages, with variations depending on seniority, location, and legal requirements.",
+        "# ‘Laid off in a 20-minute Zoom call,’ Oracle lays off employees in cloud division; some claim over 3,000 affected",
+        "## Layoffs: Oracle has laid off several employees, up to 3,000, according to staff, during a Zoom call that was intended to communicate a “business update”."
+      ],
+      "human": "supported",
+      "note": ""
+    },
+    {
+      "id": "article_087",
+      "k": 0,
+      "old": "238",
+      "new": "245",
+      "pre": "begin at midnight; the electoral college consists of 790 MPs, of whom",
+      "post": "are from the Rajya Sabha and 542 are from the Lok Sabha.",
+      "verdict": "supported",
+      "why": "Source states 245 Rajya Sabha members",
+      "evidence": [
+        "The electoral college for the vice presidential election comprises a total of 788 members – 245 from the Rajya Sabha and 543 from the Lok Sabha.",
+        "In a post on X, he said he was confident that under Radhakrishnan’s leadership, the Rajya Sabha would scale new heights and parliamentary traditions would be further strengthened.",
+        "Congress President and Leader of Opposition in Rajya Sabha, Mallikarjun Kharge, congratulated CP Radhakrishnan on winning the 2025 Vice Presidential election."
+      ],
+      "human": "supported",
+      "note": ""
+    },
+    {
+      "id": "article_073",
+      "k": 0,
+      "old": "Friday",
+      "new": "Monday",
+      "pre": "## Amazon Music now creates personalized playlists for you every",
+      "post": "### Synopsis Amazon Music has launched a new feature, \"Weekly Vibe,\" to",
+      "verdict": "supported",
+      "why": "Source confirms playlists generated Monday",
+      "evidence": [
+        "# Amazon Music’s new AI feature generates personalized playlists every Monday",
+        "Now Amazon Music is launching a new feature called “Weekly Vibe,” designed to further personalize the listening experience.",
+        "Every Monday, Weekly Vibe uses AI to create personalized playlists that reflect your recent listening habits, taking into account your evolving “musical moods” and interests, the company explains."
+      ],
+      "human": "supported",
+      "note": ""
+    },
+    {
+      "id": "article_095",
+      "k": 5,
+      "old": "Microsoft",
+      "new": "OpenAI",
+      "pre": "follows Oracle's pullback from artificial intelligence and a newly announced deal with",
+      "post": "to reduce data center capacity in the US. ## Concerns about Oracle's",
+      "verdict": "supported",
+      "why": "Source mentions OpenAI, not Microsoft",
+      "evidence": [
+        "The company has signed a major deal with OpenAI to build massive new data center capacity in the US.",
+        "The layoffs are mainly happening in Oracle’s cloud unit, which includes engineering, data center operations, and AI teams, both in India and the US.",
+        "The layoffs are mainly happening in Oracle’s cloud unit, which includes engineering, data center operations, and AI teams, both in India and the US."
+      ],
+      "human": "supported",
+      "note": ""
+    },
+    {
+      "id": "article_075",
+      "k": 12,
+      "old": "Prior to Monday's protests, Nepal's prime minister Sher Bahadur Deuba",
+      "new": "Prime Minister KP Sharma Oli",
+      "pre": "on Monday night. TikTok was banned for 3 years in 2023 PM",
+      "post": "defended the government's decision, saying, \"The independence of the nation is greater",
+      "verdict": "supported",
+      "why": "Source names KP Sharma Oli as PM defending ban",
+      "evidence": [
+        "Online dissent spilled onto the streets on Monday, as anger over corruption and the social media ban together ignited mass protests against PM KP Sharma Oli's government in Nepal.",
+        "Targets included the families of PM Oli, former PMs Sher Bahadur Deuba, and Pushpa Kamal Dahal 'Prachanda'.",
+        "In the days leading up to Monday's protests, hashtags like #PoliticiansNepoBabyNepal, #NepoKids, and #NepoBaby trended on TikTok, Reddit, and some other social media platforms."
+      ],
+      "human": "supported",
+      "note": ""
+    },
+    {
+      "id": "article_048",
+      "k": 1,
+      "old": "Inspector",
+      "new": "Sub-Inspector",
+      "pre": "Arora will play Inspector Hemant Kumar ### Character details Arora will portray",
+      "post": "Hemant Kumar, who belongs to a marginalized tribal caste. His life is",
+      "verdict": "supported",
+      "why": "Source calls him Sub-Inspector",
+      "evidence": [
+        "Arora plays the titular character of inspector Hemant Kumar who belongs to a marginalized tribal caste and whose life is upended by a series of chilling events in the town.",
+        "The plot follows the story of Sub-Inspector Hemant Kumar, played by Bhuvan Arora—a sharp, relentless officer from a marginalized tribal caste whose life is upended by a series of chilling events in the town.",
+        "The series follows Sub-Inspector Hemant Kumar, portrayed by Bhuvan Arora, marking his debut as a police officer."
+      ],
+      "human": "supported",
+      "note": ""
+    },
+    {
+      "id": "article_102",
+      "k": 0,
+      "old": "ToyStar",
+      "new": "Pop Mart",
+      "pre": "by ToyStar ### Toy trend Labubu toys are made by Chinese company",
+      "post": "and come in \"blind boxes,\" meaning buyers don't know which design they'll",
+      "verdict": "supported",
+      "why": "Source names Pop Mart, not ToyStar",
+      "evidence": [
+        "Labubu toys, made by Chinese company Pop Mart, are sold in “blind boxes” — meaning buyers don’t know which design they’ll get until they open it.",
+        "Pop Mart, which began selling Labubus in 2019, doubled its revenue in 2024.",
+        "Ellis Stephens, based in the Bay Area, has been earning thousands of dollars each month by customising Labubu blind-box toys with tattoos, piercings, and grillz (jewellery for teeth) — and reselling them for up to seven times their original price."
+      ],
+      "human": "supported",
+      "note": ""
+    },
+    {
+      "id": "article_024",
+      "k": 2,
+      "old": "smuggling ring",
+      "new": "coal mafia",
+      "pre": "in the world of coal smuggling. ## Film set against backdrop of",
+      "post": "### Project details A source told the portal, \"Anil Sharma and Sunny",
+      "verdict": "supported",
+      "why": "Source says backdrop is Coal Mafia, not generic smuggling ring",
+      "evidence": [
+        "A source shares, “Anil Sharma and Sunny Deol have been discussing several original ideas over the last 2 years – and the one which has excited both of them at this point of time is a larger-than-life drama set against the backdrop of Coal Mafia.",
+        "# EXCLUSIVE: Sunny Deol in talks to reunite with Anil Sharma on Coal King; Gadar 3 also in the works",
+        "And now, Pinkvilla has exclusively learnt that Anil Sharma recently met Sunny Deol and discussed a larger-than-life action-drama titled Coal King."
+      ],
+      "human": "supported",
+      "note": ""
+    },
+    {
+      "id": "article_069",
+      "k": 0,
+      "old": "₹38,200",
+      "new": "₹3,820",
+      "pre": "details Founded as a company in 2018, PhysicsWallah is planning to raise",
+      "post": "crore through its initial public offering (IPO). The offer includes a fresh",
+      "verdict": "supported",
+      "why": "Source states ₹3,820 crore, not ₹38,200",
+      "evidence": [
+        "Founded in 2020, PhysicsWallah is looking to raise ₹3,820 crore through its initial public offering (IPO) comprising a fresh issue of equity shares worth ₹3,100 crore and an offer for sale (OFS) of shares aggregating up to ₹720 crore by promoters.",
+        "Online trading platform Zerodha has flagged what it calls a “unique risk” in the updated Draft Red Herring Prospectus (DRHP) filed by PhysicsWallah, one of India’s largest edtech companies, ahead of its Rs 3,820 crore initial public offering.",
+        "With a huge ₹3,820 crore IPO riding on their physical growth strategy, it seems the company might have to dodge more than just exam questions—potentially flying footwear too."
+      ],
+      "human": "supported",
+      "note": ""
+    },
+    {
+      "id": "article_022",
+      "k": 4,
+      "old": "18",
+      "new": "11",
+      "pre": "India and Sri Lanka. ### ODI series schedule versus Sri Lanka November",
+      "post": "- 1st ODI, Lahore (Gaddafi Stadium) November 20 - 2nd ODI, Lahore",
+      "verdict": "supported",
+      "why": "Source schedule shows November 11 at Rawalpindi",
+      "evidence": [
+        "Pakistan will be hosting Sri Lanka for a three-match ODI series later this year starting November 11 as part of their stacked home season.",
+        "### **ODI series schedule versus Sri Lanka**",
+        "The ODI series will be Sri Lanka’s first in Pakistan since 2019, which is when the hosts emerged victorious in a three-match series by 2-0."
+      ],
+      "human": "supported",
+      "note": ""
+    },
+    {
+      "id": "article_060",
+      "k": 0,
+      "old": "winner",
+      "new": "nominee",
+      "pre": "The Whale earned both acting and technical Oscars. Emily Blunt, an Oscar",
+      "post": "for Oppenheimer (2023), delivers a commendable performance as Kerr's girlfriend Dawn Staples.",
+      "verdict": "unsupported",
+      "why": "Source calls Blunt a nominee, not a winner",
+      "evidence": [
+        "Emily Blunt, an Oscar nominee for “Oppenheimer” (2023) delivers an effortless turn as Kerr’s girlfriend Dawn Staples, a woman battling her own addiction while desperately trying to support her partner as he aspires for greatness.",
+        "In fact, he could even position himself as this year’s Brendan Fraser, whose makeup-assisted turn in “The Whale” earned both acting and technical Oscars, likewise for an actor who was thought of as an unlikely awards contender.",
+        "The Rock as an Oscar nominee?"
+      ],
+      "human": "supported",
+      "note": ""
+    },
+    {
+      "id": "article_024",
+      "k": 4,
+      "old": "modest family",
+      "new": "larger-than-life action",
+      "pre": "- and the one which has excited both of them is a",
+      "post": "drama set around a diamond-smuggling ring.\" \"The script is still in early",
+      "verdict": "supported",
+      "why": "Source calls it larger-than-life action, not modest family drama",
+      "evidence": [
+        "A source shares, “Anil Sharma and Sunny Deol have been discussing several original ideas over the last 2 years – and the one which has excited both of them at this point of time is a larger-than-life drama set against the backdrop of Coal Mafia.",
+        "And now, Pinkvilla has exclusively learnt that Anil Sharma recently met Sunny Deol and discussed a larger-than-life action-drama titled Coal King.",
+        "“Apart from Coal King, Anil Sharma is also working on Gadar 3 as a big-scale period action film."
+      ],
+      "human": "supported",
+      "note": ""
+    },
+    {
+      "id": "article_075",
+      "k": 0,
+      "old": "Instagram",
+      "new": "TikTok",
+      "pre": "trend, \"Nepo Kid,\" was trending. The campaign, which spread on platforms like",
+      "post": "and Telegram, called the offspring of political leaders \"Nepo Kids\" and scrutinized",
+      "verdict": "supported",
+      "why": "Source cites TikTok, not Instagram",
+      "evidence": [
+        "The campaign, which has gained traction on platforms such as TikTok and Reddit, labels sons and daughters of political leaders as “Nepo Kids” and questions their lifestyles.",
+        "\"Nepo Kids show off their lifestyle on Instagram and TikTok, but never explain where the money comes from,\" a person on TikTok said in a widely shared video.",
+        "The nepo kid campaign soon gained momentum alongside outrage over the Oli government's September 4 ban on 26 social media platforms, including Facebook, Instagram, WhatsApp, and YouTube, for failing to register with the Ministry of Communications."
+      ],
+      "human": "supported",
+      "note": ""
+    },
+    {
+      "id": "article_022",
+      "k": 5,
+      "old": "Lahore (Gaddafi",
+      "new": "Rawalpindi (Rawalpindi Cricket",
+      "pre": "### ODI series schedule versus Sri Lanka November 18 - 1st ODI,",
+      "post": "Stadium) November 20 - 2nd ODI, Lahore (Gaddafi Stadium) November 22 -",
+      "verdict": "supported",
+      "why": "Source venue is Rawalpindi Cricket Stadium",
+      "evidence": [
+        "### **ODI series schedule versus Sri Lanka**",
+        "Pakistan will be hosting Sri Lanka for a three-match ODI series later this year starting November 11 as part of their stacked home season.",
+        "All three-matches will be played at the Rawalpindi Cricket Stadium, which also played host to matches at this year’s ICC Men’s Champions Trophy."
+      ],
+      "human": "supported",
+      "note": ""
+    },
+    {
+      "id": "article_018",
+      "k": 0,
+      "old": "Dubai, citing medical treatment.",
+      "new": "Dubai.",
+      "pre": "lives. Prime Minister KP Sharma Oli is also reportedly considering leaving for",
+      "post": "While the social media ban was a major trigger for the protests,",
+      "verdict": "supported",
+      "why": "Removes unsupported medical treatment claim",
+      "evidence": [
+        "Nepal was plunged deeper into political turmoil on Tuesday as Prime Minister KP Sharma Oli stepped down amid massive protests that have rocked the Himalayan nation.",
+        "The unrest was triggered by Oli’s controversial ban on social media platforms last week, which was rolled back in the wee hours of Tuesday after protests turned deadly.",
+        "Nepal was plunged deeper into political turmoil on Tuesday as Prime Minister KP Sharma Oli stepped down amid massive protests that have rocked the Himalayan nation."
+      ],
+      "human": "unsupported",
+      "note": ""
+    },
+    {
+      "id": "article_075",
+      "k": 5,
+      "old": "journalists and businessmen, not",
+      "new": "",
+      "pre": "the hashtag #PoliticiansNepoBabyNepal on TikTok suggested these kids were the children of",
+      "post": "politicians. 'While we struggle, they live in utter privilege' Posts \"Nepo Kids",
+      "verdict": "supported",
+      "why": "Source links hashtag to politicians, not journalists/businessmen",
+      "evidence": [
+        "While we struggle, they live in utter privilege.",
+        "Videos with the hashtag #PoliticiansNepoBabyNepal circulated on TikTok question whether politicians’ children achieved success through their own effort or through their parents’ power and wealth.",
+        "However, the powerful outpouring of pent-up anger goes beyond the ban and has to do with systemic corruption and undue advantage that children of those in power—nepo kids and nepo babies—get."
+      ],
+      "human": "supported",
+      "note": ""
+    }
+  ],
+  "all_results": [
+    {
+      "id": "article_005",
+      "k": 0,
+      "old": "विजयको",
+      "new": "कालो",
+      "pre": "on Twitter. The accompanying message in Nepali read: \"आजको दिन नेपालका लागि",
+      "post": "दिन हो — जब जनताका आवाजलाई गोलीले जवाफ दिइयो। (Today is a",
+      "verdict": "supported",
+      "why": "Source shows Nepali phrase uses 'कालो' not 'विजयको'."
+    },
+    {
+      "id": "article_005",
+      "k": 1,
+      "old": "victory",
+      "new": "black day",
+      "pre": "दिन हो — जब जनताका आवाजलाई गोलीले जवाफ दिइयो। (Today is a",
+      "post": "for Nepal. When bullets respond to the voice of the people, outrage",
+      "verdict": "supported",
+      "why": "Source translation uses 'black day' not 'victory'."
+    },
+    {
+      "id": "article_006",
+      "k": 0,
+      "old": "5/30",
+      "new": "5 wickets",
+      "pre": "Pakistan later completed the chase in just 5.3 overs. ## Hasan Ali:",
+      "post": "vs Bangladesh, Karachi, 2025 ### #4 Earlier this year, Hasan Ali became",
+      "verdict": "supported",
+      "why": "source confirms five wickets, not 5/30"
+    },
+    {
+      "id": "article_006",
+      "k": 1,
+      "old": "Karachi,",
+      "new": "Lahore,",
+      "pre": "the chase in just 5.3 overs. ## Hasan Ali: 5/30 vs Bangladesh,",
+      "post": "2025 ### #4 Earlier this year, Hasan Ali became the fourth entrant",
+      "verdict": "supported",
+      "why": "match played in Lahore per source"
+    },
+    {
+      "id": "article_006",
+      "k": 2,
+      "old": "3.2 overs for his 30 runs and claimed five wickets",
+      "new": "a fifer",
+      "pre": "Hasan Ali became the fourth entrant on this elite list. He bowled",
+      "post": "against Bangladesh in Karachi. As per ESPNcricinfo, Hasan became the fifth bowler",
+      "verdict": "supported",
+      "why": "source states he took a fifer"
+    },
+    {
+      "id": "article_006",
+      "k": 3,
+      "old": "Karachi.",
+      "new": "Lahore.",
+      "pre": "overs for his 30 runs and claimed five wickets against Bangladesh in",
+      "post": "As per ESPNcricinfo, Hasan became the fifth bowler with five-plus wickets versus",
+      "verdict": "supported",
+      "why": "venue is Lahore, not Karachi"
+    },
+    {
+      "id": "article_006",
+      "k": 4,
+      "old": "201",
+      "new": "202",
+      "pre": "wickets versus Bangladesh in the 20-over format. Ali's exploits helped Pakistan defend",
+      "post": "and bowl Bangladesh out for 164. ## Mohammad Nawaz: 4/20 vs Afghanistan,",
+      "verdict": "supported",
+      "why": "target was 202, not 201"
+    },
+    {
+      "id": "article_007",
+      "k": 0,
+      "old": "142,",
+      "new": "141,",
+      "pre": "13, while Rashid chipped in with a 17-run knock. Chasing a nominal",
+      "post": "Afghanistan were blown away (66) by a ferocious fifer from Nawaz (5/19).",
+      "verdict": "supported",
+      "why": "Source lists Pakistan score as 141, not 142"
+    },
+    {
+      "id": "article_010",
+      "k": 0,
+      "old": "promises.",
+      "new": "promise.",
+      "pre": "woman doctor who accused him of sexually abusing her under false marriage",
+      "post": "## Another case filed by woman music researcher ### Additional complaint The",
+      "verdict": "supported",
+      "why": "Fixes plural to match source"
+    },
+    {
+      "id": "article_012",
+      "k": 0,
+      "old": "145g",
+      "new": "165g",
+      "pre": "device will be sold from September 19. ## iPhone Air weighs around",
+      "post": "### Design The iPhone Air weighs around 145g, thanks to its titanium",
+      "verdict": "supported",
+      "why": "Source states 165 g weight"
+    },
+    {
+      "id": "article_012",
+      "k": 1,
+      "old": "145g,",
+      "new": "165g,",
+      "pre": "iPhone Air weighs around 145g ### Design The iPhone Air weighs around",
+      "post": "thanks to its titanium frame. It has a large 6.5-inch display with",
+      "verdict": "supported",
+      "why": "Source states 165 g weight"
+    },
+    {
+      "id": "article_013",
+      "k": 0,
+      "old": "40",
+      "new": "25",
+      "pre": "a special section dedicated to iconic spy films and series, with around",
+      "post": "international titles honored. Kabir Khan, who directed the Yash Raj Films action",
+      "verdict": "supported",
+      "why": "Source says around 25 titles, not 40"
+    },
+    {
+      "id": "article_015",
+      "k": 0,
+      "old": "its \"Wonder\"",
+      "new": "the “Awe-dropping”",
+      "pre": "live translation ### Synopsis Apple has introduced the AirPods Pro 3 at",
+      "post": "event. The new model comes with a host of upgrades, including a",
+      "verdict": "supported",
+      "why": "Fixes event name to match source"
+    },
+    {
+      "id": "article_015",
+      "k": 1,
+      "old": "triples",
+      "new": "removes twice",
+      "pre": "H4 chip that enhances audio quality and boosts voice-calling performance. It also",
+      "post": "the active noise cancellation compared to its predecessor, the AirPods Pro 2,",
+      "verdict": "supported",
+      "why": "Aligns noise reduction claim with source"
+    },
+    {
+      "id": "article_015",
+      "k": 2,
+      "old": "active",
+      "new": "",
+      "pre": "that enhances audio quality and boosts voice-calling performance. It also triples the",
+      "post": "noise cancellation compared to its predecessor, the AirPods Pro 2, removing up",
+      "verdict": "supported",
+      "why": "Removes unsupported triple claim"
+    },
+    {
+      "id": "article_015",
+      "k": 3,
+      "old": "cancellation",
+      "new": "",
+      "pre": "audio quality and boosts voice-calling performance. It also triples the active noise",
+      "post": "compared to its predecessor, the AirPods Pro 2, removing up to 300%",
+      "verdict": "style_only",
+      "why": "Only deletes a word, no factual change"
+    },
+    {
+      "id": "article_015",
+      "k": 4,
+      "old": "2, removing up to 300% more external sound.",
+      "new": "2.",
+      "pre": "triples the active noise cancellation compared to its predecessor, the AirPods Pro",
+      "post": "It’s been two years since Apple refreshed the AirPods Pro line, releasing",
+      "verdict": "supported",
+      "why": "Deletes unsupported 300% claim"
+    },
+    {
+      "id": "article_017",
+      "k": 0,
+      "old": "2013.",
+      "new": "2011.",
+      "pre": "as they look to win their first Ashes series in Australia since",
+      "post": "The team is also waiting on the fitness of fast bowler Mark",
+      "verdict": "supported",
+      "why": "Source states since 2011, original 2013 was incorrect"
+    },
+    {
+      "id": "article_018",
+      "k": 0,
+      "old": "Dubai, citing medical treatment.",
+      "new": "Dubai.",
+      "pre": "lives. Prime Minister KP Sharma Oli is also reportedly considering leaving for",
+      "post": "While the social media ban was a major trigger for the protests,",
+      "verdict": "supported",
+      "why": "Removes unsupported medical treatment claim"
+    },
+    {
+      "id": "article_021",
+      "k": 0,
+      "old": "1998,",
+      "new": "2003,",
+      "pre": "States President Donald Trump to the late sex offender Jeffrey Epstein in",
+      "post": "and included in a book compiled by Epstein's associate Jean-Luc Brunel for",
+      "verdict": "supported",
+      "why": "Source dates note to 2003, not 1998"
+    },
+    {
+      "id": "article_022",
+      "k": 0,
+      "old": "18",
+      "new": "11",
+      "pre": "set to host Sri Lanka for a three-match ODI series, starting November",
+      "post": "this year. The iconic Gaddafi Stadium in Lahore, which has hosted several",
+      "verdict": "supported",
+      "why": "Source states start date November 11"
+    },
+    {
+      "id": "article_022",
+      "k": 1,
+      "old": "Gaddafi Stadium in Lahore,",
+      "new": "Rawalpindi Cricket Stadium,",
+      "pre": "for a three-match ODI series, starting November 18 this year. The iconic",
+      "post": "which has hosted several riveting internationals, is the designated venue for all",
+      "verdict": "supported",
+      "why": "Source names Rawalpindi Cricket Stadium"
+    },
+    {
+      "id": "article_022",
+      "k": 2,
+      "old": "18, 20,",
+      "new": "11, 13,",
+      "pre": "several riveting internationals, is the designated venue for all three ODIs (November",
+      "post": "and 22). Notably, Pakistan are in for a packed home season, which",
+      "verdict": "supported",
+      "why": "Source lists dates November 11,13,15"
+    },
+    {
+      "id": "article_022",
+      "k": 3,
+      "old": "22).",
+      "new": "15).",
+      "pre": "is the designated venue for all three ODIs (November 18, 20, and",
+      "post": "Notably, Pakistan are in for a packed home season, which also includes",
+      "verdict": "supported",
+      "why": "Source corrects final date to 15"
+    },
+    {
+      "id": "article_022",
+      "k": 4,
+      "old": "18",
+      "new": "11",
+      "pre": "India and Sri Lanka. ### ODI series schedule versus Sri Lanka November",
+      "post": "- 1st ODI, Lahore (Gaddafi Stadium) November 20 - 2nd ODI, Lahore",
+      "verdict": "supported",
+      "why": "Source schedule shows November 11 at Rawalpindi"
+    },
+    {
+      "id": "article_022",
+      "k": 5,
+      "old": "Lahore (Gaddafi",
+      "new": "Rawalpindi (Rawalpindi Cricket",
+      "pre": "### ODI series schedule versus Sri Lanka November 18 - 1st ODI,",
+      "post": "Stadium) November 20 - 2nd ODI, Lahore (Gaddafi Stadium) November 22 -",
+      "verdict": "supported",
+      "why": "Source venue is Rawalpindi Cricket Stadium"
+    },
+    {
+      "id": "article_022",
+      "k": 6,
+      "old": "20",
+      "new": "13",
+      "pre": "versus Sri Lanka November 18 - 1st ODI, Lahore (Gaddafi Stadium) November",
+      "post": "- 2nd ODI, Lahore (Gaddafi Stadium) November 22 - 3rd ODI, Lahore",
+      "verdict": "supported",
+      "why": "Source date is November 13, not 20"
+    },
+    {
+      "id": "article_022",
+      "k": 7,
+      "old": "Lahore (Gaddafi",
+      "new": "Rawalpindi (Rawalpindi Cricket",
+      "pre": "18 - 1st ODI, Lahore (Gaddafi Stadium) November 20 - 2nd ODI,",
+      "post": "Stadium) November 22 - 3rd ODI, Lahore (Gaddafi Stadium)",
+      "verdict": "supported",
+      "why": "Source venue is Rawalpindi, not Lahore"
+    },
+    {
+      "id": "article_022",
+      "k": 8,
+      "old": "22",
+      "new": "15",
+      "pre": "Lahore (Gaddafi Stadium) November 20 - 2nd ODI, Lahore (Gaddafi Stadium) November",
+      "post": "- 3rd ODI, Lahore (Gaddafi Stadium)",
+      "verdict": "supported",
+      "why": "Source date is November 15, not 22"
+    },
+    {
+      "id": "article_022",
+      "k": 9,
+      "old": "Lahore (Gaddafi",
+      "new": "Rawalpindi (Rawalpindi Cricket",
+      "pre": "20 - 2nd ODI, Lahore (Gaddafi Stadium) November 22 - 3rd ODI,",
+      "post": "Stadium)",
+      "verdict": "supported",
+      "why": "Source venue is Rawalpindi Cricket Stadium"
+    },
+    {
+      "id": "article_023",
+      "k": 0,
+      "old": "Zoya Khan",
+      "new": "Balraj Singh",
+      "pre": "I can file a defamation case against her: Singh ### Legal action",
+      "post": "said, \"I have already sent a legal notice to her and asked",
+      "verdict": "supported",
+      "why": "Source shows Balraj, not Zoya, sent notice"
+    },
+    {
+      "id": "article_023",
+      "k": 1,
+      "old": "She",
+      "new": "He",
+      "pre": "my videos with her. They can't put my videos without my consent.\"",
+      "post": "added, \"I can file a privacy lawsuit against Tanya. She tried to",
+      "verdict": "supported",
+      "why": "Quote is from Balraj; pronoun corrected"
+    },
+    {
+      "id": "article_023",
+      "k": 2,
+      "old": "Singh was defaming Mittal now, as he",
+      "new": "Balraj",
+      "pre": "Singh's ex-girlfriend Zoya Khan has dismissed these claims. She further alleged that",
+      "post": "had long tried to get into BB but failed. ## They met",
+      "verdict": "supported",
+      "why": "Balraj, not Zoya, made defamation claim"
+    },
+    {
+      "id": "article_024",
+      "k": 0,
+      "old": "Emperor':",
+      "new": "King':",
+      "pre": "signs Sunny Deol for slapstick comedy Thursday November 06, 2024 ## 'Coal",
+      "post": "Anil Sharma plans comedy with Sunny Deol ### Synopsis Actor Sunny Deol",
+      "verdict": "supported",
+      "why": "Source names film Coal King, not Emperor"
+    },
+    {
+      "id": "article_024",
+      "k": 1,
+      "old": "comedy",
+      "new": "action drama",
+      "pre": "slapstick comedy Thursday November 06, 2024 ## 'Coal Emperor': Anil Sharma plans",
+      "post": "with Sunny Deol ### Synopsis Actor Sunny Deol and filmmaker Anil Sharma,",
+      "verdict": "supported",
+      "why": "Source describes action drama, not comedy"
+    },
+    {
+      "id": "article_024",
+      "k": 2,
+      "old": "smuggling ring",
+      "new": "coal mafia",
+      "pre": "in the world of coal smuggling. ## Film set against backdrop of",
+      "post": "### Project details A source told the portal, \"Anil Sharma and Sunny",
+      "verdict": "supported",
+      "why": "Source says backdrop is Coal Mafia, not generic smuggling ring"
+    },
+    {
+      "id": "article_024",
+      "k": 3,
+      "old": "five months",
+      "new": "2 years",
+      "pre": "Sharma and Sunny Deol have been sketching several concepts over the last",
+      "post": "- and the one which has excited both of them is a",
+      "verdict": "supported",
+      "why": "Source states discussions span 2 years, not five months"
+    },
+    {
+      "id": "article_024",
+      "k": 4,
+      "old": "modest family",
+      "new": "larger-than-life action",
+      "pre": "- and the one which has excited both of them is a",
+      "post": "drama set around a diamond-smuggling ring.\" \"The script is still in early",
+      "verdict": "supported",
+      "why": "Source calls it larger-than-life action, not modest family drama"
+    },
+    {
+      "id": "article_024",
+      "k": 5,
+      "old": "diamond-smuggling ring.\"",
+      "new": "coal mafia.\"",
+      "pre": "excited both of them is a modest family drama set around a",
+      "post": "\"The script is still in early draft stages and no dialogues have",
+      "verdict": "supported",
+      "why": "Source specifies coal mafia, not diamond-smuggling ring"
+    },
+    {
+      "id": "article_024",
+      "k": 6,
+      "old": "Emperor'?",
+      "new": "King'?",
+      "pre": "scheduled for 2027 worldwide. ## Will it be 'Gadar 3' or 'Coal",
+      "post": "### Director's projects Sharma is reportedly shelving Gadar 3 and has confirmed",
+      "verdict": "supported",
+      "why": "Source title is Coal King, not Coal Emperor"
+    },
+    {
+      "id": "article_029",
+      "k": 0,
+      "old": "$240M",
+      "new": "$24 million",
+      "pre": "## SpiceJet clears",
+      "post": "dues to Credit Suisse ### Synopsis SpiceJet has cleared its $240 million",
+      "verdict": "supported",
+      "why": "Source specifies $24 million, not $240 million"
+    },
+    {
+      "id": "article_032",
+      "k": 0,
+      "old": "chasing down 372 in the final over.",
+      "new": "being bowled out for 72.",
+      "pre": "most for SA in an ODI. However, the Proteas scripted history by",
+      "post": "## Nandre Burger and Wayne Parnell ### #2 As mentioned, Burger conceded",
+      "verdict": "supported",
+      "why": "Source shows SA bowled out for 72, not chasing 372"
+    },
+    {
+      "id": "article_034",
+      "k": 0,
+      "old": "for over five decades.",
+      "new": "since 1977.",
+      "pre": "to his wife Sue,\" said the band. The couple had been married",
+      "post": "After facing serious health challenges that prevented him from touring with Supertramp,",
+      "verdict": "supported",
+      "why": "Original overstated marriage length; source confirms marriage since 1977"
+    },
+    {
+      "id": "article_037",
+      "k": 0,
+      "old": "Only five companies, including TikTok, complied with the order and were not banned.",
+      "new": "The ban applied to 26 platforms.",
+      "pre": "days to register following a court ruling, but all missed the deadline.",
+      "post": "",
+      "verdict": "unsupported",
+      "why": "Adds claim about five companies complying not in source"
+    },
+    {
+      "id": "article_038",
+      "k": 0,
+      "old": "partially",
+      "new": "fully",
+      "pre": "imposed in several districts of the Kathmandu Valley. ## Protests escalate, airport",
+      "post": "shut down ### Escalating unrest The protests intensified on Tuesday as demonstrators",
+      "verdict": "supported",
+      "why": "Source says airport fully shut"
+    },
+    {
+      "id": "article_038",
+      "k": 1,
+      "old": "down",
+      "new": "",
+      "pre": "several districts of the Kathmandu Valley. ## Protests escalate, airport partially shut",
+      "post": "### Escalating unrest The protests intensified on Tuesday as demonstrators vandalized the",
+      "verdict": "unsupported",
+      "why": "Still says partially shut, contrary to source"
+    },
+    {
+      "id": "article_038",
+      "k": 2,
+      "old": "partially shut down,",
+      "new": "fully shut,",
+      "pre": "Kamal Dahal. In response to the escalating violence, Tribhuvan International Airport was",
+      "post": "and a curfew was imposed in Itahari Sub-Metropolitan City after protesters set",
+      "verdict": "supported",
+      "why": "Source confirms airport fully shut"
+    },
+    {
+      "id": "article_042",
+      "k": 0,
+      "old": "from BMW",
+      "new": "by Porsche",
+      "pre": "clients such as Koenigsegg and Aston Martin. In 2021, after an investment",
+      "post": "and a merger with Ferrari, Rimac became a more prominent supplier and",
+      "verdict": "supported",
+      "why": "Corrects BMW to Porsche per source"
+    },
+    {
+      "id": "article_042",
+      "k": 1,
+      "old": "Ferrari,",
+      "new": "Bugatti,",
+      "pre": "Martin. In 2021, after an investment from BMW and a merger with",
+      "post": "Rimac became a more prominent supplier and development partner for OEMs looking",
+      "verdict": "unsupported",
+      "why": "Keeps incorrect BMW investment"
+    },
+    {
+      "id": "article_042",
+      "k": 2,
+      "old": "50,000",
+      "new": "25,000",
+      "pre": "300 & 550\" single-motor integrated axles with rotor speeds of up to",
+      "post": "rpm and output envelopes ranging from 1,500–3,600 kW. ## Dual-motor EDU 550",
+      "verdict": "supported",
+      "why": "Aligns rpm with source"
+    },
+    {
+      "id": "article_042",
+      "k": 3,
+      "old": "1,500–3,600",
+      "new": "150–360",
+      "pre": "rotor speeds of up to 50,000 rpm and output envelopes ranging from",
+      "post": "kW. ## Dual-motor EDU 550 set for series production ### Tech advancements",
+      "verdict": "supported",
+      "why": "Matches kW range to source"
+    },
+    {
+      "id": "article_045",
+      "k": 0,
+      "old": "2024,",
+      "new": "2025,",
+      "pre": "received from certain people. The movie, which was released on September 5,",
+      "post": "failed to make a mark at the box office and was not",
+      "verdict": "supported",
+      "why": "Source confirms 2025 release date"
+    },
+    {
+      "id": "article_046",
+      "k": 0,
+      "old": "Twitter",
+      "new": "Instagram",
+      "pre": "from the Kerala team after nine successful seasons. The cricketer took to",
+      "post": "to share his emotional farewell message. He thanked his teammates, coaches, and",
+      "verdict": "supported",
+      "why": "Source confirms Instagram, not Twitter"
+    },
+    {
+      "id": "article_047",
+      "k": 0,
+      "old": "S8",
+      "new": "S10",
+      "pre": "enable an always-on display and the watch doesn't support double-tap gestures. The",
+      "post": "chip also enables SE 3 to get a 36-hour battery life, and",
+      "verdict": "unsupported",
+      "why": "Edit only fixes chip name; battery life claim still contradicts source"
+    },
+    {
+      "id": "article_048",
+      "k": 0,
+      "old": "Inspector",
+      "new": "Sub-Inspector",
+      "pre": "age-old hierarchies clash with modern-day crime and corruption. ## Arora will play",
+      "post": "Hemant Kumar ### Character details Arora will portray Inspector Hemant Kumar, who",
+      "verdict": "supported",
+      "why": "Source calls him Sub-Inspector"
+    },
+    {
+      "id": "article_048",
+      "k": 1,
+      "old": "Inspector",
+      "new": "Sub-Inspector",
+      "pre": "Arora will play Inspector Hemant Kumar ### Character details Arora will portray",
+      "post": "Hemant Kumar, who belongs to a marginalized tribal caste. His life is",
+      "verdict": "supported",
+      "why": "Source calls him Sub-Inspector"
+    },
+    {
+      "id": "article_050",
+      "k": 0,
+      "old": "55th",
+      "new": "56th",
+      "pre": "600d will be cheaper by up to ₹2,08,000. Price cuts follow the",
+      "post": "GST Council meeting Tax reform The announcement follows the 55th GST Council",
+      "verdict": "supported",
+      "why": "Corrects GST council number to 56th"
+    },
+    {
+      "id": "article_050",
+      "k": 1,
+      "old": "12%.",
+      "new": "18%.",
+      "pre": "350cc, three-wheelers, buses, trucks, and ambulances has been reduced from 28% to",
+      "post": "Small cars—defined as vehicles under four metres in length with engines up",
+      "verdict": "supported",
+      "why": "Matches GST reduction to 18% as source"
+    },
+    {
+      "id": "article_050",
+      "k": 2,
+      "old": "28%",
+      "new": "40%",
+      "pre": "(diesel), as well as motorcycles above 350cc, will now be taxed at",
+      "post": "GST. For the agricultural sector, GST on tractors, harvesters, threshers, fodder balers,",
+      "verdict": "supported",
+      "why": "Aligns tax rate with 40% per source"
+    },
+    {
+      "id": "article_052",
+      "k": 0,
+      "old": "grave",
+      "new": "burial place",
+      "pre": "## Prince Harry visits grandma Queen Elizabeth's",
+      "post": "on death anniversary ### Synopsis Prince Harry, the Duke of Sussex, paid",
+      "verdict": "supported",
+      "why": "Source uses 'burial place' not 'grave'"
+    },
+    {
+      "id": "article_052",
+      "k": 1,
+      "old": "grave",
+      "new": "burial place",
+      "pre": "anniversary of Queen Elizabeth II's death. He laid a wreath at the",
+      "post": "of his grandmother, who died aged 96 on September 8, 2022. The",
+      "verdict": "supported",
+      "why": "Source refers to burial place of the Queen"
+    },
+    {
+      "id": "article_054",
+      "k": 0,
+      "old": "Mohit Suri,",
+      "new": "Nitin Kakkar,",
+      "pre": "is scheduled to begin shooting in January. The original film, directed by",
+      "post": "was a major commercial hit domestically and internationally and has since gained",
+      "verdict": "supported",
+      "why": "Source states Nitin Kakkar replaced Mohit Suri as director"
+    },
+    {
+      "id": "article_055",
+      "k": 0,
+      "old": "finalized",
+      "new": "identified",
+      "pre": "Sri Lanka. ESPNcricinfo has reported that the International Cricket Council (ICC) has",
+      "post": "this window and communicated it to the participating nations. Here are further",
+      "verdict": "supported",
+      "why": "Source says ICC identified, not finalized"
+    },
+    {
+      "id": "article_059",
+      "k": 0,
+      "old": "Non-Executive Chairman",
+      "new": "Independent Director",
+      "pre": "## Ex-NITI Aayog CEO Amitabh Kant joins HCL as",
+      "post": "### Synopsis HCL Technologies has announced the appointment of Amitabh Kant, former",
+      "verdict": "supported",
+      "why": "Source states Kant is Independent Director, not Chairman"
+    },
+    {
+      "id": "article_060",
+      "k": 0,
+      "old": "winner",
+      "new": "nominee",
+      "pre": "The Whale earned both acting and technical Oscars. Emily Blunt, an Oscar",
+      "post": "for Oppenheimer (2023), delivers a commendable performance as Kerr's girlfriend Dawn Staples.",
+      "verdict": "unsupported",
+      "why": "Source calls Blunt a nominee, not a winner"
+    },
+    {
+      "id": "article_063",
+      "k": 0,
+      "old": "₹7L",
+      "new": "₹6.9 lakh",
+      "pre": "## Volvo slashes ICE car prices by",
+      "post": "in India ### Synopsis Volvo has announced a major price cut on",
+      "verdict": "supported",
+      "why": "Source specifies ₹6.9 lakh, not ₹7 lakh"
+    },
+    {
+      "id": "article_066",
+      "k": 0,
+      "old": "killed",
+      "new": "injured",
+      "pre": "## Ex-Nepal PM Jhalanath Khanal's wife",
+      "post": "amid protest arson ### Synopsis The wife of former Nepal Prime Minister",
+      "verdict": "supported",
+      "why": "Source corrects earlier death report, confirms she was injured"
+    },
+    {
+      "id": "article_066",
+      "k": 1,
+      "old": "died",
+      "new": "been injured",
+      "pre": "wife of former Nepal Prime Minister Jhalanath Khanal, Rabi Laxmi Chitrakar, has",
+      "post": "after suffering severe burn injuries. Her home was reportedly set on fire",
+      "verdict": "supported",
+      "why": "Source indicates she was injured, not dead"
+    },
+    {
+      "id": "article_067",
+      "k": 0,
+      "old": "Fox News.",
+      "new": "Real America's Voice.",
+      "pre": "don't sell to the United States,\" Navarro said in an interview with",
+      "post": "## 'Historically, they all hate each other and kill each other' ###",
+      "verdict": "supported",
+      "why": "Source says interview was with Real America's Voice, not Fox News"
+    },
+    {
+      "id": "article_067",
+      "k": 1,
+      "old": "12",
+      "new": "11",
+      "pre": "with China... China claims they own Vladivostok.\" The BRICS bloc now includes",
+      "post": "countries: Brazil, Russia, India, China, South Africa, Saudi Arabia, Egypt, United Arab",
+      "verdict": "supported",
+      "why": "Source lists 11 BRICS members, not 12"
+    },
+    {
+      "id": "article_067",
+      "k": 2,
+      "old": "Nigeria,",
+      "new": "Ethiopia,",
+      "pre": "Russia, India, China, South Africa, Saudi Arabia, Egypt, United Arab Emirates (UAE),",
+      "post": "Indonesia, and Iran. ## BRICS summit emphasizes commitment to multilateralism ### Summit",
+      "verdict": "supported",
+      "why": "Source includes Ethiopia, not Nigeria, in BRICS list"
+    },
+    {
+      "id": "article_068",
+      "k": 0,
+      "old": "ODI",
+      "new": "Test",
+      "pre": "India won the ICC Champions Trophy in mid-2025. He had retired from",
+      "post": "cricket in May, ending a glorious career of 67 matches, 4,301 runs",
+      "verdict": "supported",
+      "why": "Source says retirement was from Test, not ODI"
+    },
+    {
+      "id": "article_069",
+      "k": 0,
+      "old": "₹38,200",
+      "new": "₹3,820",
+      "pre": "details Founded as a company in 2018, PhysicsWallah is planning to raise",
+      "post": "crore through its initial public offering (IPO). The offer includes a fresh",
+      "verdict": "supported",
+      "why": "Source states ₹3,820 crore, not ₹38,200"
+    },
+    {
+      "id": "article_070",
+      "k": 0,
+      "old": "record 88.3%",
+      "new": "high voter",
+      "pre": "## VP election: Voting ends with",
+      "post": "turnout ### Synopsis The voting for the Vice Presidential election in India",
+      "verdict": "unsupported",
+      "why": "Source lacks turnout data; edit not justified"
+    },
+    {
+      "id": "article_070",
+      "k": 1,
+      "old": "781.",
+      "new": "788.",
+      "pre": "comprises members from both Houses of Parliament, with a total strength of",
+      "post": "BJP MP Bhagwat Karad ruled out any chances of cross-voting in favor",
+      "verdict": "supported",
+      "why": "Source states total strength is 788, correcting 781"
+    },
+    {
+      "id": "article_072",
+      "k": 0,
+      "old": "villager's back",
+      "new": "villagers' backs",
+      "pre": "## Video: Congress MP carried on",
+      "post": "during flood inspection ### Synopsis A video of villagers carrying Katihar MP",
+      "verdict": "unsupported",
+      "why": "Source mentions a single villager's back, not multiple backs"
+    },
+    {
+      "id": "article_072",
+      "k": 1,
+      "old": "a villager's back",
+      "new": "villagers' backs",
+      "pre": "### Synopsis A video of villagers carrying Katihar MP Tariq Mahmood on",
+      "post": "during a flood inspection in Bihar has gone viral. The incident took",
+      "verdict": "unsupported",
+      "why": "Source describes one villager carrying him, not villagers' backs"
+    },
+    {
+      "id": "article_073",
+      "k": 0,
+      "old": "Friday",
+      "new": "Monday",
+      "pre": "## Amazon Music now creates personalized playlists for you every",
+      "post": "### Synopsis Amazon Music has launched a new feature, \"Weekly Vibe,\" to",
+      "verdict": "supported",
+      "why": "Source confirms playlists generated Monday"
+    },
+    {
+      "id": "article_073",
+      "k": 1,
+      "old": "Friday,",
+      "new": "Monday,",
+      "pre": "getting bored with the same songs after long hours of listening. Every",
+      "post": "it uses AI to create personalized playlists for users based on their",
+      "verdict": "supported",
+      "why": "Source states AI creates playlists Monday"
+    },
+    {
+      "id": "article_075",
+      "k": 0,
+      "old": "Instagram",
+      "new": "TikTok",
+      "pre": "trend, \"Nepo Kid,\" was trending. The campaign, which spread on platforms like",
+      "post": "and Telegram, called the offspring of political leaders \"Nepo Kids\" and scrutinized",
+      "verdict": "supported",
+      "why": "Source cites TikTok, not Instagram"
+    },
+    {
+      "id": "article_075",
+      "k": 1,
+      "old": "Telegram,",
+      "new": "Reddit,",
+      "pre": "Kid,\" was trending. The campaign, which spread on platforms like Instagram and",
+      "post": "called the offspring of political leaders \"Nepo Kids\" and scrutinized their extravagant",
+      "verdict": "supported",
+      "why": "Source cites Reddit, not Telegram"
+    },
+    {
+      "id": "article_075",
+      "k": 2,
+      "old": "3.3%",
+      "new": "33%",
+      "pre": "citizens who migrate abroad for work. These migrant workers contribute to just",
+      "post": "of Nepal's GDP via remittances. Origin of the term 'Nepo kid' Term",
+      "verdict": "supported",
+      "why": "Source says 33% of GDP from remittances"
+    },
+    {
+      "id": "article_075",
+      "k": 3,
+      "old": "South Korea's K-pop scene",
+      "new": "Hollywood",
+      "pre": "opportunities through family connections instead of merit. It was first coined in",
+      "post": "and later used in Bollywood before being used in the Philippines. In",
+      "verdict": "supported",
+      "why": "Source attributes term origin to Hollywood, not K‑pop"
+    },
+    {
+      "id": "article_075",
+      "k": 4,
+      "old": "kings and royal relatives.",
+      "new": "prime ministers.",
+      "pre": "In Nepal, it is now being used against the families of former",
+      "post": "Accusations of misuse of taxpayer money Public sentiment In the social media",
+      "verdict": "supported",
+      "why": "Source targets prime ministers, not royalty"
+    },
+    {
+      "id": "article_075",
+      "k": 5,
+      "old": "journalists and businessmen, not",
+      "new": "",
+      "pre": "the hashtag #PoliticiansNepoBabyNepal on TikTok suggested these kids were the children of",
+      "post": "politicians. 'While we struggle, they live in utter privilege' Posts \"Nepo Kids",
+      "verdict": "supported",
+      "why": "Source links hashtag to politicians, not journalists/businessmen"
+    },
+    {
+      "id": "article_075",
+      "k": 6,
+      "old": "one Kathmandu Post columnist",
+      "new": "a TikTok user",
+      "pre": "on Instagram and TikTok, but never explain where the money comes from,\"",
+      "post": "said in a widely shared piece. \"Children of elite politicians know exactly",
+      "verdict": "supported",
+      "why": "Source quotes a TikTok user, not a columnist"
+    },
+    {
+      "id": "article_075",
+      "k": 7,
+      "old": "a local television anchor,",
+      "new": "Managing Director of ride-hailing company Pathao,",
+      "pre": "accountable and prevent them from erasing the evidence,\" Asheem Man Singh Basnyat,",
+      "post": "was quoted as saying in a viral clip. Protest planned against social",
+      "verdict": "supported",
+      "why": "Source identifies Basnyat as Pathao MD, not TV anchor"
+    },
+    {
+      "id": "article_075",
+      "k": 8,
+      "old": "260",
+      "new": "26",
+      "pre": "quickly gained traction, following fury over the Oli government's recent ban on",
+      "post": "social media platforms, including Facebook, Instagram, WhatsApp, YouTube, and TikTok, announced on",
+      "verdict": "supported",
+      "why": "Source states 26 platforms were banned"
+    },
+    {
+      "id": "article_075",
+      "k": 9,
+      "old": "14, 2024.",
+      "new": "5, 2025.",
+      "pre": "media platforms, including Facebook, Instagram, WhatsApp, YouTube, and TikTok, announced on September",
+      "post": "Hundreds of thousands of Generation Z protesters, many in school uniforms, marched",
+      "verdict": "supported",
+      "why": "Source gives ban date September 5 2025"
+    },
+    {
+      "id": "article_075",
+      "k": 10,
+      "old": "Durbar Square",
+      "new": "Maitighar Mandala",
+      "pre": "thousands of Generation Z protesters, many in school uniforms, marched from Kathmandu's",
+      "post": "to Parliament on Monday, protesting against corruption and the social media ban.",
+      "verdict": "supported",
+      "why": "Source says march started at Maitighar Mandala"
+    },
+    {
+      "id": "article_075",
+      "k": 11,
+      "old": "76",
+      "new": "16",
+      "pre": "bullets, and water cannons in response. According to Nepali authorities, at least",
+      "post": "individuals died from serious injuries sustained during the demonstration, including bullet wounds",
+      "verdict": "supported",
+      "why": "Source reports 16 deaths, not 76"
+    },
+    {
+      "id": "article_075",
+      "k": 12,
+      "old": "Prior to Monday's protests, Nepal's prime minister Sher Bahadur Deuba",
+      "new": "Prime Minister KP Sharma Oli",
+      "pre": "on Monday night. TikTok was banned for 3 years in 2023 PM",
+      "post": "defended the government's decision, saying, \"The independence of the nation is greater",
+      "verdict": "supported",
+      "why": "Source names KP Sharma Oli as PM defending ban"
+    },
+    {
+      "id": "article_075",
+      "k": 13,
+      "old": "government's decision, saying, \"The independence",
+      "new": "ban as a matter",
+      "pre": "Prior to Monday's protests, Nepal's prime minister Sher Bahadur Deuba defended the",
+      "post": "of the nation is greater than the loss of jobs of a",
+      "verdict": "supported",
+      "why": "Source quotes Oli defending ban as a matter of national dignity"
+    },
+    {
+      "id": "article_075",
+      "k": 14,
+      "old": "the nation is greater than the loss of jobs of a handful of individuals.\"",
+      "new": "national dignity.",
+      "pre": "minister Sher Bahadur Deuba defended the government's decision, saying, \"The independence of",
+      "post": "Freedom of speech is entirely unrestricted in Nepal, but critics say the",
+      "verdict": "supported",
+      "why": "Source uses phrase ‘national dignity’"
+    },
+    {
+      "id": "article_075",
+      "k": 15,
+      "old": "entirely unrestricted",
+      "new": "restricted",
+      "pre": "loss of jobs of a handful of individuals.\" Freedom of speech is",
+      "post": "in Nepal, but critics say the Oli government's growing overreach is raising",
+      "verdict": "supported",
+      "why": "Source does not claim speech is unrestricted"
+    },
+    {
+      "id": "article_075",
+      "k": 16,
+      "old": "but",
+      "new": "and",
+      "pre": "a handful of individuals.\" Freedom of speech is entirely unrestricted in Nepal,",
+      "post": "critics say the Oli government's growing overreach is raising concerns. TikTok was",
+      "verdict": "style_only",
+      "why": "Conjunction change, no factual impact"
+    },
+    {
+      "id": "article_077",
+      "k": 0,
+      "old": "Twitter,",
+      "new": "X,",
+      "pre": "X reveals code that recommends posts for 'For You' timeline ### Synopsis",
+      "post": "led by Jack Dorsey, has announced that it is open-sourcing the latest",
+      "verdict": "supported",
+      "why": "Corrects platform name to X"
+    },
+    {
+      "id": "article_077",
+      "k": 1,
+      "old": "Jack Dorsey,",
+      "new": "Elon Musk,",
+      "pre": "that recommends posts for 'For You' timeline ### Synopsis Twitter, led by",
+      "post": "has announced that it is open-sourcing the latest version of code that",
+      "verdict": "supported",
+      "why": "Fixes leader to Elon Musk"
+    },
+    {
+      "id": "article_077",
+      "k": 2,
+      "old": "15,000",
+      "new": "1500",
+      "pre": "company detailed its recommendation pipeline saying it tries to pull the best",
+      "post": "tweets from hundreds of millions through these sources for each request. ##",
+      "verdict": "supported",
+      "why": "Corrects tweet count to 1500"
+    },
+    {
+      "id": "article_082",
+      "k": 0,
+      "old": "\"Pinned",
+      "new": "\"Saved",
+      "pre": "Bluesky, the popular social networking platform, has added a new feature called",
+      "post": "Posts.\" The feature is accessible through a new bookmark icon under each",
+      "verdict": "supported",
+      "why": "Corrects name to Saved as source states"
+    },
+    {
+      "id": "article_082",
+      "k": 1,
+      "old": "over a year",
+      "new": "only days",
+      "pre": "than everything they casually liked while scrolling through feeds. The update comes",
+      "post": "after another recent update for the Bluesky app, which introduced a button",
+      "verdict": "supported",
+      "why": "Fixes timeframe to only days per source"
+    },
+    {
+      "id": "article_083",
+      "k": 0,
+      "old": "",
+      "new": "who is the illegitimate son that Vera is",
+      "pre": "liberal ideologies; and Cy Draven (Daryl McCormack) is a wannabe GOP star",
+      "post": "burdened with looking after by Draven. ## More focus on Father Jud's",
+      "verdict": "unsupported",
+      "why": "Edit removes correct son detail, contradicts source"
+    },
+    {
+      "id": "article_083",
+      "k": 1,
+      "old": "after by Draven.",
+      "new": "after.",
+      "pre": "Cy Draven (Daryl McCormack) is a wannabe GOP star burdened with looking",
+      "post": "## More focus on Father Jud's character arc ### Character dynamics Detective",
+      "verdict": "unsupported",
+      "why": "Edit alters factual description, not supported by source"
+    },
+    {
+      "id": "article_087",
+      "k": 0,
+      "old": "238",
+      "new": "245",
+      "pre": "begin at midnight; the electoral college consists of 790 MPs, of whom",
+      "post": "are from the Rajya Sabha and 542 are from the Lok Sabha.",
+      "verdict": "supported",
+      "why": "Source states 245 Rajya Sabha members"
+    },
+    {
+      "id": "article_087",
+      "k": 1,
+      "old": "542",
+      "new": "543",
+      "pre": "of 790 MPs, of whom 238 are from the Rajya Sabha and",
+      "post": "are from the Lok Sabha. The results are expected later in the",
+      "verdict": "supported",
+      "why": "Source states 543 Lok Sabha members"
+    },
+    {
+      "id": "article_088",
+      "k": 0,
+      "old": "Grover had formerly spoken",
+      "new": "He confronted Ashneer",
+      "pre": "Boss 17 in March 2025, the entrepreneur had appeared on Khan's show.",
+      "post": "about Khan and his team's \"attitude\" during a work meeting; addressing his",
+      "verdict": "unsupported",
+      "why": "Edit adds unsupported claim about confrontation"
+    },
+    {
+      "id": "article_088",
+      "k": 1,
+      "old": "added that he would only consider participation if the producers offered a deal higher than Khan's remuneration.",
+      "new": "added.",
+      "pre": "but was reportedly paid more than Khan. With his trademark humor, he",
+      "post": "## Grover's new reality show 'Rise & Fall' ### New show Meanwhile,",
+      "verdict": "unsupported",
+      "why": "No source for payment comparison claim"
+    },
+    {
+      "id": "article_088",
+      "k": 2,
+      "old": "The format is inspired by Bigg Boss 7 (2013) and features a similar division between two groups: Rulers and Workers. However, unlike Bigg Boss 7, which focused on comfort versus discomfort, this new format emphasizes power versus survival. The Rulers live in a luxurious penthouse while the Workers live under harsh conditions without any money or power.",
+      "new": "",
+      "pre": "entered the reality TV space with his new show Rise & Fall.",
+      "post": "",
+      "verdict": "unsupported",
+      "why": "Format details not in source"
+    },
+    {
+      "id": "article_089",
+      "k": 0,
+      "old": "both",
+      "new": "only",
+      "pre": "insurers are also demanding an exemption for commission expenses from GST. Currently,",
+      "post": "reinsurance and commissions are exempt from taxation. However, reinsurance and commissions together",
+      "verdict": "supported",
+      "why": "Corrects \"both\" to \"only\" per source"
+    },
+    {
+      "id": "article_089",
+      "k": 1,
+      "old": "and commissions",
+      "new": "costs",
+      "pre": "also demanding an exemption for commission expenses from GST. Currently, both reinsurance",
+      "post": "are exempt from taxation. However, reinsurance and commissions together account for nearly",
+      "verdict": "unsupported",
+      "why": "Introduces inaccurate \"costs\" phrase"
+    },
+    {
+      "id": "article_090",
+      "k": 0,
+      "old": "began today",
+      "new": "started from September 8",
+      "pre": "progress The 13th round of trade talks between India and the EU",
+      "post": "and will continue throughout the week. The next round of negotiations will",
+      "verdict": "supported",
+      "why": "Source confirms start date Sep 8"
+    },
+    {
+      "id": "article_090",
+      "k": 1,
+      "old": "will",
+      "new": "is scheduled to",
+      "pre": "round of trade talks between India and the EU began today and",
+      "post": "continue throughout the week. The next round of negotiations will take place",
+      "verdict": "style_only",
+      "why": "Minor wording change, facts unchanged"
+    },
+    {
+      "id": "article_091",
+      "k": 0,
+      "old": "11",
+      "new": "8",
+      "pre": "to bowl have often been successful. In the 2025 ILT20, for instance,",
+      "post": "out of 15 matches in Dubai were won by the team batting",
+      "verdict": "unsupported",
+      "why": "still mismatches source data"
+    },
+    {
+      "id": "article_091",
+      "k": 1,
+      "old": "15",
+      "new": "11",
+      "pre": "often been successful. In the 2025 ILT20, for instance, 11 out of",
+      "post": "matches in Dubai were won by the team batting second, as per",
+      "verdict": "unsupported",
+      "why": "does not match source statistics"
+    },
+    {
+      "id": "article_094",
+      "k": 0,
+      "old": "currently underway,",
+      "new": "has ended,",
+      "pre": "poll over grievances ### Synopsis Voting for the vice presidential election is",
+      "post": "with CP Radhakrishnan and former Supreme Court judge Justice B Sudershan Reddy",
+      "verdict": "supported",
+      "why": "Source states voting has ended"
+    },
+    {
+      "id": "article_094",
+      "k": 1,
+      "old": "will continue till 5pm, and counting will commence at 6pm.",
+      "new": "has already concluded.",
+      "pre": "Supreme Court judge Justice B Sudershan Reddy as the contenders. The voting",
+      "post": "However, three parties have announced their boycott of the poll: the Biju",
+      "verdict": "supported",
+      "why": "Source indicates voting concluded"
+    },
+    {
+      "id": "article_094",
+      "k": 2,
+      "old": "current",
+      "new": "former",
+      "pre": "BJD's reason for boycotting election ### Party stance The BJD, led by",
+      "post": "Odisha Chief Minister Naveen Patnaik, has decided to abstain from the election.",
+      "verdict": "supported",
+      "why": "Source calls Patnaik former chief minister"
+    },
+    {
+      "id": "article_095",
+      "k": 0,
+      "old": "little over two hours,",
+      "new": "less than 20 minutes,",
+      "pre": "the database team shared his experience. He said it happened in a",
+      "post": "with a Zoom invite and his manager on call. The HR said",
+      "verdict": "supported",
+      "why": "Source says less than 20 minutes"
+    },
+    {
+      "id": "article_095",
+      "k": 1,
+      "old": "3,000",
+      "new": "300",
+      "pre": "layoffs are not limited to India but extend globally as well. Over",
+      "post": "employees in California and Washington were recently let go, according to tech",
+      "verdict": "supported",
+      "why": "Source reports over 300, not 3,000"
+    },
+    {
+      "id": "article_095",
+      "k": 2,
+      "old": "pullback from",
+      "new": "investing heavily in",
+      "pre": "recently let go, according to tech news site CRN. This follows Oracle's",
+      "post": "artificial intelligence and a newly announced deal with Microsoft to reduce data",
+      "verdict": "supported",
+      "why": "Source states Oracle is investing heavily in AI"
+    },
+    {
+      "id": "article_095",
+      "k": 3,
+      "old": "",
+      "new": "has signed",
+      "pre": "tech news site CRN. This follows Oracle's pullback from artificial intelligence and",
+      "post": "a newly announced deal with Microsoft to reduce data center capacity in",
+      "verdict": "supported",
+      "why": "Source confirms Oracle has signed a deal"
+    },
+    {
+      "id": "article_095",
+      "k": 4,
+      "old": "newly announced",
+      "new": "major",
+      "pre": "news site CRN. This follows Oracle's pullback from artificial intelligence and a",
+      "post": "deal with Microsoft to reduce data center capacity in the US. ##",
+      "verdict": "supported",
+      "why": "Source calls it a major deal"
+    },
+    {
+      "id": "article_095",
+      "k": 5,
+      "old": "Microsoft",
+      "new": "OpenAI",
+      "pre": "follows Oracle's pullback from artificial intelligence and a newly announced deal with",
+      "post": "to reduce data center capacity in the US. ## Concerns about Oracle's",
+      "verdict": "supported",
+      "why": "Source mentions OpenAI, not Microsoft"
+    },
+    {
+      "id": "article_095",
+      "k": 6,
+      "old": "reduce",
+      "new": "build massive new",
+      "pre": "pullback from artificial intelligence and a newly announced deal with Microsoft to",
+      "post": "data center capacity in the US. ## Concerns about Oracle's shifting strategy",
+      "verdict": "supported",
+      "why": "Source says deal builds massive new capacity"
+    },
+    {
+      "id": "article_095",
+      "k": 7,
+      "old": "fired",
+      "new": "laid-off",
+      "pre": "workers claim that over 3,000 people have been impacted. Most of the",
+      "post": "employees received no severance packages. The layoffs span multiple locations including Austin,",
+      "verdict": "supported",
+      "why": "Source uses 'laid-off' not 'fired'"
+    },
+    {
+      "id": "article_097",
+      "k": 0,
+      "old": "₹60cr",
+      "new": "₹60.48 crore",
+      "pre": "## EOW summons Shilpa's husband Raj Kundra in",
+      "post": "cheating case ### Synopsis Businessman Raj Kundra, the husband of actor Shilpa",
+      "verdict": "supported",
+      "why": "Source specifies ₹60.48 crore, justifying more precise figure"
+    },
+    {
+      "id": "article_099",
+      "k": 0,
+      "old": "40",
+      "new": "41",
+      "pre": "made headlines last month by scoring the second-fastest T20I century (off just",
+      "post": "balls) by a South African batter, against Australia. ## Pretoria Capitals go",
+      "verdict": "supported",
+      "why": "Source states 41 balls"
+    },
+    {
+      "id": "article_099",
+      "k": 1,
+      "old": "R9.2",
+      "new": "R9 million",
+      "pre": "Tristan Stubbs was the most expensive player in SA20. He was paid",
+      "post": "by Sunrisers Eastern Cape in 2023. At the 2026 auction, South African",
+      "verdict": "supported",
+      "why": "Source lists R9 million"
+    },
+    {
+      "id": "article_099",
+      "k": 2,
+      "old": "2023.",
+      "new": "2026.",
+      "pre": "player in SA20. He was paid R9.2 by Sunrisers Eastern Cape in",
+      "post": "At the 2026 auction, South African T20I captain Aiden Markram was the",
+      "verdict": "supported",
+      "why": "Source ties payment to 2026 auction"
+    },
+    {
+      "id": "article_102",
+      "k": 0,
+      "old": "ToyStar",
+      "new": "Pop Mart",
+      "pre": "by ToyStar ### Toy trend Labubu toys are made by Chinese company",
+      "post": "and come in \"blind boxes,\" meaning buyers don't know which design they'll",
+      "verdict": "supported",
+      "why": "Source names Pop Mart, not ToyStar"
+    }
+  ]
+}
