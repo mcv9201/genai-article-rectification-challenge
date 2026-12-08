@@ -99,7 +99,7 @@ def test_rectifier(count: int):
 
 def rectify_all(workers: int = 6):
     """
-    Generate rectified articles for all 100 articles.
+    Generate rectified articles for all 104 articles.
     """
     # Load article mapping
     with open('article_mapping.json', 'r') as f:
@@ -131,7 +131,7 @@ if __name__ == "__main__":
     parser.add_argument(
         'command',
         choices=['test', 'rectify-all'],
-        help='Command to execute: "test" to process first 16 articles, "rectify-all" to process all 100 articles'
+        help='Command to execute: "test" to process first 16 articles, "rectify-all" to process all 104 articles'
     )
     parser.add_argument(
         '--workers',

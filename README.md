@@ -299,6 +299,10 @@ What drove the decisions:
   0.43 for 025's "battery life improves by 20%").
 - **Cost:** about 4.6k tokens per article; a full run costs about $0.25. Total development spend was about $0.70 of $3.
 
+Run-to-run variance: the model is sampled, so results move by a few points between fresh runs. A clean clone
+installed with plain `pip` and run with no cache gave similarity 0.960, annotated-error recall 0.82 and a median of
+2.2% words changed. It ran in 102 s for $0.22, with no article falling back and all hard checks passing.
+
 Known limitations: about 15% of annotated errors are still missed, mostly subtle attribution and paraphrase
 errors in the heavily corrupted articles (004, 015, 024, 025). Some of the human references contain judgement
 calls (e.g. 009 shortens "Mallika Arora" to "Arora") that a source-grounded editor won't reproduce.
